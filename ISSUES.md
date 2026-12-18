@@ -47,3 +47,7 @@ Logged 2026-12-18 during discovery and capture. Per CLAUDE.md rule 2, none of th
 29. **Sideways scrolling on phones** on /category/blog/ in our capture: the page measures 839px wide in a 390px window.
 30. **Testimonial attributions are styled inconsistently** on /communication/: "– AC" and "– RB" are bold body text, "– NB" is bold in the heading font and "– BH" is a regular-weight `<h4>`.
 31. **One internal link goes somewhere unexpected.** "Speech and Language Therapist" on /solution-focused-practice/ links to `https://www.susannahstobart.co.uk/` (the homepage, with `www`), while the same words on /about/ link to /communication/.
+
+## Found during the build, 2026-12-18
+
+32. **Two dead links repointed (CLAUDE.md D29).** The footer's "Upcoming workshops" and "Find out more" on /solution-focused-practice/ went to the 404 in #24. In the rebuild both go to https://refindyourway.co.uk/training/, with their text unchanged. The address printed in the post "Don’t Worry, Be Happy" is unchanged, and still leads nowhere if a reader types it in.

@@ -43,7 +43,7 @@ On refindyourway only small sage text failed AA, so a darker text token was enou
 | White on footer note panel | `#8e8e8e` | 3.28 | `#666666` | 5.74 |
 | Copyright line | `#d1d1d1` on `#7a7a7a` | 2.81 | `#d1d1d1` on `#595959` | 4.59 |
 
-The original brand blue and purple stay for headings of 24px and up (AA for large text is 3:1; the lowest here is 3.08), borders and quote marks. The footer is the most visible change. See plan.md Q3.
+The original brand blue and purple stay for headings of 24px and up (AA for large text is 3:1; the lowest here is 3.08), borders and quote marks. The footer is the most visible change. Approved: CLAUDE.md D27.
 
 ## 3. Typography
 
@@ -108,9 +108,9 @@ Breakpoints are the same Divi set: 480, 768, **981** (nav swap and column stacki
 | `0 3px 5px -3px rgba(0,0,0,.3)` | `--shadow-nav` | Nav band at rest, so D9's resting shadow is the live one |
 | `0 12px 18px -8px #b4c8e8` | none | One testimonial on /solution-focused-practice/; normalised to `--shadow-card` |
 
-## 7. Proposed `src/styles/tokens.css` values
+## 7. `src/styles/tokens.css` values
 
-Sketch only, not written to `src/`. The comments mark names that do not exist in the reference.
+As proposed in planning. `src/styles/tokens.css` is now the source of truth; docs/plan.md §7 lists where it differs. The comments mark names that do not exist in the reference.
 
 ```css
 @theme {

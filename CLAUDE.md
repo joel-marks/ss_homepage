@@ -26,17 +26,17 @@
 
 ## Decisions
 
-Decided by Joel and recorded 2026-12-18 in planning. The numbering is this site's own; the matching reference decision is in square brackets. Where a decision is a scoped exception to a rule above, it says so. Questions still open are in docs/plan.md §6; record the answers here before building.
+Decided by Joel and recorded 2026-12-18 in planning. The numbering is this site's own; the matching reference decision is in square brackets. Where a decision is a scoped exception to a rule above, it says so. The questions in docs/plan.md §6 were answered on 2026-12-18 and are recorded as D25 to D32.
 
 ### Adopted from ss_refindyourway
 
 - **D1. Type scale** [D1]. One consistent fluid scale using `clamp()`, derived from the live desktop sizes. Nothing overflows at 390px. No heading smaller than body text. Replaces Divi's inconsistent mobile overrides.
 - **D2. Clean Markdown** [D3] *(scoped exception to rule 1)*. Content is clean Markdown, not raw HTML. Every word, punctuation mark and quote stays identical. Blank paragraphs and Gutenberg/Divi migration debris are dropped.
 - **D3. Alt text** [D4] *(scoped exception to rule 1)*. Write alt text for every meaningful image; decorative images get empty alt. All proposed alt text goes in `docs/alt-text-review.md` (file, page, proposed alt) for client sign-off.
-- **D4. Small-text contrast** [D6]. Small text must pass WCAG AA (4.5:1). Where a brand colour fails, keep the original for surfaces, borders and large headings, and use a darker same-hue token for small text. Called out in the build report and ISSUES.md because the client may want it reverted. On this site much of the small text is white on a brand colour, so some surfaces would need to darken: docs/plan.md Q3, not yet approved.
+- **D4. Small-text contrast** [D6]. Small text must pass WCAG AA (4.5:1). Where a brand colour fails, keep the original for surfaces, borders and large headings, and use a darker same-hue token for small text. Called out in the build report and ISSUES.md because the client may want it reverted. On this site much of the small text is white on a brand colour, so some surfaces darken too: D27.
 - **D5. Site name in metadata** [D10]. Visible text stays verbatim, including inconsistent names. Metadata (title suffix, `og:site_name`, schema) uses "Susannah Stobart".
 - **D6. Favicon** [D11]. The live site has none. Derive one from the logo's speech bubbles, with apple-touch-icon and manifest sizes, and log it in ISSUES.md for client review.
-- **D7. Sticky nav with revealing contact bar** [D12]. Primary nav sticky; the top bar hides by transform on scroll down and returns on scroll up, near the top, or on focus. No layout shift; stays in the tab order; instant under `prefers-reduced-motion`. Whether the logo band hides with the top bar is open: docs/plan.md Q7.
+- **D7. Sticky nav with revealing contact bar** [D12]. Primary nav sticky; the top bar hides by transform on scroll down and returns on scroll up, near the top, or on focus. No layout shift; stays in the tab order; instant under `prefers-reduced-motion`. The logo band hides with the top bar: D31.
 - **D8. Active nav item** [D14, D24]. Current page's nav item underlined from tokens (`--size-nav-underline` at 2px, `--space-nav-underline-offset`, the active nav colour) with `aria-current="page"`.
 - **D9. Nav shadow** [D13]. `--shadow-nav` at rest, `--shadow-nav-scrolled` once scrolled.
 - **D10. Anchor offsets** [D15]. Every anchor target gets `scroll-margin-top: var(--anchor-offset)` = `calc(var(--nav-h) + 10vh)`, with `--nav-h` measured at runtime. The only live anchor is `#Testimonials` on the homepage; keep it.
@@ -48,15 +48,28 @@ Decided by Joel and recorded 2026-12-18 in planning. The numbering is this site'
 ### Specific to this site
 
 - **D15. Footer wording** *(visible text change, approved)* [D21]. Drop the trailing "| carbon neutral hosting" and its separator. The rest of the line is verbatim.
-- **D16. Category archive** [D2]. Rebuild `/category/blog/` at its existing URL, styled as the blog index.
+- **D16. Category archive** [D2]. Rebuild `/category/blog/` at its existing URL, styled as the blog index, without the newsletter band (D30).
 - **D17. Author archive.** Do not rebuild `/author/admin/` as a page. Generate a minimal redirect page at that slug: meta refresh to `/blog/`, canonical link to `/blog/`, and noindex.
 - **D18. One `<h1>` per page.** Demote the extra `<h1>`s to `<h2>`, styled to look as they do now. Structural only; no text changes. On `/blog/`, which has none, the existing "Blog" heading becomes the `<h1>`.
-- **D19. Contact form** *(new visible text, approved)* [D9, D29]. Added to `/contact/`, with the mechanics from `docs/form-snippet.html`. Labels and button match refindyourway: "Name", "Email Address", "Message", "Submit". No reCAPTCHA. `osf.js` (deferred, only on this page) handles submission and Turnstile, and its status messages come from the service. Styling from tokens in `src/styles/osf.css`. Joel supplies the OpenSendForm key before the build. The heading above the form and its placement are open: docs/plan.md Q1 and Q2.
+- **D19. Contact form** *(new visible text, approved)* [D9, D29]. Added to `/contact/`, with the mechanics from `docs/form-snippet.html`. Labels and button match refindyourway: "Name", "Email Address", "Message", "Submit". No reCAPTCHA. `osf.js` (deferred, only on this page) handles submission and Turnstile, and its status messages come from the service. Styling from tokens in `src/styles/osf.css`. Heading and placement: D25 and D26. Key and fields: D32.
 - **D20. Typos and inconsistent names** stay verbatim and are logged in ISSUES.md (rules 1 and 2).
 - **D21. Unused images.** `susannah-folder-work.webp` and `iasti-1-150x150-1.png` are not used and have been deleted from `src/assets/images/` (noted in docs/media-manifest.md).
 - **D22. Footer links.** The footer lists that Divi made clickable with JavaScript become real `<a>` elements with verbatim text.
 - **D23. No scroll-spy** [D25, D30]. No nav item on this site links to an on-page anchor, so `NavScrollSpy` is not copied.
 - **D24. Verification.** `npm run build` followed by `npm run verify-text` after every build; the script's EXPECTED list names every deliberate text difference and nothing else.
+
+### Answers to the planning questions
+
+Decided by Joel on 2026-12-18 in the build brief, which numbered them D1 to D8. They follow on here because D1 to D8 above were already taken; the brief's number is in square brackets.
+
+- **D25. Form heading** [brief D1]. The form sits under the existing "Get in touch" heading. No new heading.
+- **D26. Form placement** [brief D2]. Same section as the contact details: to their right on desktop, below them on mobile.
+- **D27. Darker grounds** [brief D3]. The darker blue, purple, feature-band grey and footer backgrounds in docs/design-tokens.md §2 are accepted for WCAG AA. Listed in docs/client-signoff.md.
+- **D28. Quote marks and arrow circles** [brief D4] *(scoped exception to rule 1)*. The icon-font glyphs become text characters (“ and →) or CSS, hidden from assistive tech. No icon library, no hand-drawn SVG.
+- **D29. Dead links to the sister site** [brief D5] *(scoped exception to rule 2)*. "Upcoming workshops" (footer) and "Find out more" (/solution-focused-practice/) point to https://refindyourway.co.uk/training/. Link text unchanged. Logged in ISSUES.md and docs/client-signoff.md. The same dead address printed as text in "Don’t Worry, Be Happy" stays.
+- **D30. Newsletter band** [brief D6] *(visible text removed, approved)*. Left off /category/blog/, because it is wired to a Divi demo Mailchimp account. The removed text is recorded in docs/client-signoff.md.
+- **D31. Sticky header** [brief D7]. Only the nav band stays on screen. The top bar and logo slide away together on scroll down and return on scroll up or near the top.
+- **D32. Form key and fields** [brief D8]. The key is the one in docs/form-snippet.html (ending 1ca9). The form sends `name`, `email` and `message`.
 
 Not inherited, because they are specific to refindyourway: its colours and gradients, the Training page treatments (D5, D18, D19, D27, D28), the terms PDF (D23), the homepage leaf row (D16), the book-cover shadow (D20) and its anchor names.
 

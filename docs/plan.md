@@ -1,6 +1,6 @@
 # Rebuild plan
 
-Written 2026-12-18. Nothing has been scaffolded or built. Read with CLAUDE.md, which wins where the two disagree; D-numbers below are this site's own. "The reference" is ss_refindyourway at commit 94d40fe. Token values are in docs/design-tokens.md.
+Written 2026-12-18; updated the same day with Joel's answers to §6 and then built. Read with CLAUDE.md, which wins where the two disagree; D-numbers below are this site's own. "The reference" is ss_refindyourway at commit 94d40fe. Token values are in docs/design-tokens.md.
 
 ## 1. Pages
 
@@ -14,7 +14,7 @@ Every page has the same chrome: top contact bar, logo and tagline band, nav band
 | `/solution-focused-practice/` | Title, then text beside photo. Grey feature band: small heading, very large heading, text, then a white panel running off the left edge with three marked items. One testimonial panel. White training call-out on grey |
 | `/contact/` | "Basic Fee Structure". "Get in touch" on grey, plus the new form |
 | `/blog/` | "Blog" title, then six cards in three columns |
-| `/category/blog/` | "blog" title, then the same cards with a "date \| blog" line. Newsletter band (Q6) |
+| `/category/blog/` | "blog" title, then the same cards with a "date \| blog" line. The newsletter band is left out (D30) |
 | Post | Blue band with title and date. Body. Previous and next links. "Related Posts": three cards |
 
 No nav item links to an on-page anchor, so there is no scroll-spy (D23). The homepage's `id="Testimonials"` is the only anchor on the site. Nothing links to it, but it is kept (rule 3) with the standard offset.
@@ -35,7 +35,7 @@ Two rules apply to every copied file and do not count as adaptations: comments t
 
 | Component | Changes |
 |---|---|
-| `StickyHeader` | Custom element renamed from `rfyw-header` to `site-header`. Its `bar` slot holds the top bar **and** the logo band (Q7) |
+| `StickyHeader` | Custom element renamed from `rfyw-header` to `site-header`. Its `bar` slot holds the top bar **and** the logo band (D31) |
 | `BackToTop` | Element renamed to `site-to-top`. Behaviour unchanged |
 | `MobileNav` | Element renamed to `site-nav`. Hamburger centred in the nav band. The panel also lists email, phone and location, which the hidden top bar would otherwise take away from phone users |
 | `PrimaryNav` | Heading font, 17px, centred, dark idle colour, blue active colour. Keeps the 2px underline. Scroll-spy comments removed |
@@ -61,10 +61,10 @@ Two rules apply to every copied file and do not count as adaptations: comments t
 | `Masthead` | Logo left, two-line tagline right; stacked on phones |
 | `ServiceCard` | Bordered card with title, text and button, in blue or purple |
 | `Panel` | White rounded box with the large shadow. Used by the testimonial panels and the training call-out |
-| `QuoteMark` | Decorative quote mark in three sizes (Q4) |
+| `QuoteMark` | Decorative quote mark in three sizes (D28) |
 | `LogoRow` | Three logos in a row, stacked on phones |
 | `OffsetPanel` | White panel that runs off the left edge inside the grey feature band |
-| `FeatureItem` | Marker, title and rich text, for the three items in that panel (Q4) |
+| `FeatureItem` | Marker, title and rich text, for the three items in that panel (D28) |
 
 ### Not needed
 
@@ -121,7 +121,7 @@ Order is newest first. The live index places cards column by column in the marku
 
 ### Footer links (D22)
 
-Six real `<a>` elements with the live text, from `data/site.ts`: About, Speech & Language Therapy (`/communication/`), Solution Focused Practice, Pricing and Contact (`/contact/`), Read the blog (`/blog/`), Upcoming workshops (Q5).
+Six real `<a>` elements with the live text, from `data/site.ts`: About, Speech & Language Therapy (`/communication/`), Solution Focused Practice, Pricing and Contact (`/contact/`), Read the blog (`/blog/`), Upcoming workshops (https://refindyourway.co.uk/training/, D29).
 
 ### Headings (D18)
 
@@ -144,7 +144,7 @@ Browser titles stay exactly as they are ("SLT - Susannah Stobart" and so on). Si
 
 ### Checking the text
 
-`verify-text.mjs` skips `author-admin`. Its EXPECTED list will name: the copyright year and dropped hosting text, "Skip to content", the four form strings, the hidden "Success!", and the newsletter strings if Q6 is approved.
+`verify-text.mjs` skips `author-admin`. Its EXPECTED list will name: the copyright year and dropped hosting text, "Skip to content", the four form strings, the hidden "Success!", and the newsletter strings (D30).
 
 ## 4. Build order
 
@@ -159,22 +159,26 @@ Browser titles stay exactly as they are ("SLT - Susannah Stobart" and so on). Si
 
 ## 5. Risks
 
-- **The footer and purple band will look different.** AA contrast needs darker grounds, not just darker text (Q3).
+- **The footer and purple band will look different.** AA contrast needs darker grounds, not just darker text (D27).
 - **Nav at 981px.** The six labels wrap on the live site. The smaller nav text should fit on one line, but this needs checking first.
-- **Three post images are missing** (MISSING-MEDIA.md). Without the originals, those two posts ship without pictures.
+- **Three post images are missing** (MISSING-MEDIA.md). Without the originals, those two posts ship without pictures, with no placeholder or gap.
 - **Feeds and sitemap.** WordPress serves `/feed/` and `/sitemap_index.xml`; the rebuild will not, as on the reference. Search engines find the pages through links.
 - **The form cannot be fully tested locally.** OpenSendForm only answers allowed origins, so the real test is on the live domain.
 - **Privacy.** The form sends visitor data to OpenSendForm and Cloudflare, and this site has no privacy notice. Raise it in client-signoff.md.
 
-## 6. Decisions needed from Joel
+## 6. Decisions from Joel
 
-1. **Form heading.** Recommendation: add no new heading. The existing "Get in touch" sits above both the contact details and the form, and labels the form for screen readers. If you want one, I suggest "Send a message".
-2. **Form placement.** Recommendation: inside the "Get in touch" section, which is half empty on desktop. Contact details on the left (2/5), form on the right (3/5); on phones the form goes below the details.
-3. **Contrast on coloured backgrounds.** Recommendation: accept the darker grounds in design-tokens.md §2. Blue and purple shift slightly; the footer goes from light to mid grey. The alternative is to exempt the footer or the purple band and log it.
-4. **Quote marks and arrow circles.** The live site draws these with the Font Awesome icon font. Recommendation: no icon library. Use a large “ character in the heading font, and a → character in a CSS circle. They will look close, not identical.
-5. **Dead link to the sister site.** "Upcoming workshops" (footer, every page) and "Find out more" (Solution Focused Practice) go to a page that now returns 404. Recommendation: point both to https://refindyourway.co.uk/training/ and keep the link text. The same address printed in the text of "Don’t Worry, Be Happy" stays as it is.
-6. **Newsletter band on /category/blog/.** Its form is wired to a Divi demo Mailchimp account, so sign-ups never reach Susannah. Recommendation: leave the band out. This removes visible text, so it needs your approval; otherwise I reproduce it inert, as on refindyourway.
-7. **What stays on screen when scrolling.** This header has three bands, about 190px tall on desktop. Recommendation: only the nav band (about 50px) stays; the top bar and logo band slide away together on scroll down and return on scroll up.
-8. **Form key and fields.** `docs/form-snippet.html` already holds a key ending `1ca9`, different from refindyourway's, but with only `email` and `message` fields. Is that the final key, and will the form accept a `name` field too? Recommendation: keep the key if it is this site's own, and add `name` in OpenSendForm before the build.
+All eight questions were answered on 2026-12-18. CLAUDE.md holds the binding wording.
 
-Also needed before launch, if you can find them: the three originals in MISSING-MEDIA.md.
+| Question | Answer | CLAUDE.md |
+|---|---|---|
+| Q1. Form heading | No new heading; the form sits under "Get in touch" | D25 |
+| Q2. Form placement | Beside the contact details on desktop, below them on mobile | D26 |
+| Q3. Contrast on coloured grounds | Accept the darker blue, purple and footer grounds | D27 |
+| Q4. Quote marks and arrow circles | Text characters or CSS, no icon library, no drawn SVG | D28 |
+| Q5. Dead links to the sister site | Both go to https://refindyourway.co.uk/training/, text unchanged | D29 |
+| Q6. Newsletter band on /category/blog/ | Left out; removed text recorded in client-signoff.md | D30 |
+| Q7. What stays on screen when scrolling | Only the nav band; top bar and logo slide away together | D31 |
+| Q8. Form key and fields | Key ending `1ca9`; sends name, email and message | D32 |
+
+Still useful before launch, if they can be found: the three originals in MISSING-MEDIA.md.
