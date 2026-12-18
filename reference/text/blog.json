@@ -1,0 +1,277 @@
+[
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]/#text",
+  "text": "hello@susannahstobart.co.uk"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]/#text",
+  "text": "07897 246800"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]/#text",
+  "text": "South Oxfordshire, OX11 9AX"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]/#text",
+  "text": "hello@susannahstobart.co.uk"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]/#text",
+  "text": "07897 246800"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[3]/a[1]/#text",
+  "text": "South Oxfordshire, OX11 9AX"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/p[1]/#text",
+  "text": "Speech & Language Therapy"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/p[1]/#text",
+  "text": "Solution Focused Practice"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]/#text",
+  "text": "Home"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]/#text",
+  "text": "About"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]/#text",
+  "text": "Speech and Language Therapy"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[4]/a[1]/#text",
+  "text": "Solution Focused Practice"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[5]/a[1]/#text",
+  "text": "Blog"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[6]/a[1]/#text",
+  "text": "Contact and Fees"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]/#text",
+  "text": "Home"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]/#text",
+  "text": "About"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[3]/a[1]/#text",
+  "text": "Speech and Language Therapy"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[4]/a[1]/#text",
+  "text": "Solution Focused Practice"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[5]/a[1]/#text",
+  "text": "Blog"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[6]/a[1]/#text",
+  "text": "Contact and Fees"
+ },
+ {
+  "tag": "h2",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h2[1]/#text",
+  "text": "Blog"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/h2[1]/a[1]/#text",
+  "text": "What’s in a Word"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/p[1]/span[1]/#text",
+  "text": "Jun 26, 2025"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[1]/#text",
+  "text": "I think about words a lot. That’s my job! In fact, a crucial part in both my work as a Speech and Language Therapy and Solution Focused practitioner. However, my thoughts for this blog were inspired by hearing of a novel word on the news. Have you heard of the term..."
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/a[1]/#text",
+  "text": "read more"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/article[2]/h2[1]/a[1]/#text",
+  "text": "Finding a ‘Bridge Over Troubled Waters’"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/article[2]/p[1]/span[1]/#text",
+  "text": "Jul 25, 2023"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/article[2]/div[1]/div[1]/p[1]/#text",
+  "text": "I was working recently with a client, not long retired from the music production industry, who has an aphasia following a significant stroke. The title of the song, Bridge Over Troubled Waters, written by Simon and Garfunkel seemed highly appropriate in the context of..."
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/article[2]/div[1]/a[1]/#text",
+  "text": "read more"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/article[1]/h2[1]/a[1]/#text",
+  "text": "Don’t Worry, Be Happy"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/article[1]/p[1]/span[1]/#text",
+  "text": "Oct 14, 2024"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[1]/p[1]/#text",
+  "text": "In just over two weeks, I will be co-delivering a training course on Solution Focused Brief Therapy (SFBT), with Kidge Burns. SFBT is widely used in counselling and coaching to help individuals achieve desired changes in their lives. However, it can also be highly..."
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/article[1]/div[1]/a[1]/#text",
+  "text": "read more"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/article[2]/h2[1]/a[1]/#text",
+  "text": "‘Let’s Get Loud’"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/article[2]/p[1]/span[1]/#text",
+  "text": "Mar 19, 2023"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/article[2]/div[1]/div[1]/p[1]/#text",
+  "text": "Another song title seems appropriate to use after the LSVT Loud® therapy I have been delivering this week. Even more appropriate given my client is a keen collector of vinyl records. Although I am not sure Jennifer Lopez and Let’s Get Loud, released in 1999 will be in..."
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/article[2]/div[1]/a[1]/#text",
+  "text": "read more"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/article[1]/h2[1]/a[1]/#text",
+  "text": "Mind the Gap – bridging the lack of communication therapy in Oxfordshire and beyond"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/article[1]/p[1]/span[1]/#text",
+  "text": "Feb 13, 2024"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/article[1]/div[1]/div[1]/p[1]/#text",
+  "text": "Speech and Language Therapists play a pivotal role in addressing a spectrum of issues, from speech production to managing swallowing difficulties, known as Dysphagia. However, the demand for Dysphagia treatment has surged over the years, overshadowing the attention to..."
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/article[1]/div[1]/a[1]/#text",
+  "text": "read more"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/article[2]/h2[1]/a[1]/#text",
+  "text": "“It ain’t what you do it’s the way that you do it”"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/article[2]/p[1]/span[1]/#text",
+  "text": "Feb 9, 2023"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/article[2]/div[1]/div[1]/p[1]/#text",
+  "text": "At first glance the song ‘It ain’t what you do it’s the way that you do it’, by Bananarama and Fun Boy Three, seems to be a long way from my work as a speech and language therapist. That is, until you consider it in the context of how words and speech can sound...."
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/article[2]/div[1]/a[1]/#text",
+  "text": "read more"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/#text",
+  "text": "Speech and Language Therapy sessions work best face to face. For those who wish to be seen face to face and are unable to travel themselves I am available to travel to appointments in Didcot, Wallingford, Oxford, Abingdon, Henley, Reading, Goring, Pangbourne and other towns and villages across Oxfordshire and West Berkshire."
+ },
+ {
+  "tag": "h5",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/h5[1]/#text",
+  "text": "Explore Our Services"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/p[1]/#text",
+  "text": "About"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[3]/div[1]/p[1]/#text",
+  "text": "Speech & Language Therapy"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/p[1]/#text",
+  "text": "Solution Focused Practice"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[5]/div[1]/p[1]/#text",
+  "text": "Pricing and Contact"
+ },
+ {
+  "tag": "h5",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[6]/div[1]/h5[1]/#text",
+  "text": "Stay Informed"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[7]/div[1]/p[1]/#text",
+  "text": "Read the blog"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[8]/div[1]/p[1]/#text",
+  "text": "Upcoming workshops"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/p[1]/span[1]/#text",
+  "text": "© 2025 S. Stobart | web services Joel Marks | carbon neutral hosting"
+ }
+]

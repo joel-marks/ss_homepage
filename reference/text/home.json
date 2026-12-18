@@ -1,0 +1,302 @@
+[
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]/#text",
+  "text": "hello@susannahstobart.co.uk"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]/#text",
+  "text": "07897 246800"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]/#text",
+  "text": "South Oxfordshire, OX11 9AX"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]/#text",
+  "text": "hello@susannahstobart.co.uk"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]/#text",
+  "text": "07897 246800"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[3]/a[1]/#text",
+  "text": "South Oxfordshire, OX11 9AX"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/p[1]/#text",
+  "text": "Speech & Language Therapy"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/p[1]/#text",
+  "text": "Solution Focused Practice"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]/#text",
+  "text": "Home"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]/#text",
+  "text": "About"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]/#text",
+  "text": "Speech and Language Therapy"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[4]/a[1]/#text",
+  "text": "Solution Focused Practice"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[5]/a[1]/#text",
+  "text": "Blog"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[6]/a[1]/#text",
+  "text": "Contact and Fees"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]/#text",
+  "text": "Home"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]/#text",
+  "text": "About"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[3]/a[1]/#text",
+  "text": "Speech and Language Therapy"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[4]/a[1]/#text",
+  "text": "Solution Focused Practice"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[5]/a[1]/#text",
+  "text": "Blog"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[6]/a[1]/#text",
+  "text": "Contact and Fees"
+ },
+ {
+  "tag": "h1",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/#text",
+  "text": "Oxfordshire based Speech and Language Therapy"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/p[1]/#text",
+  "text": "If you or an adult family member have been affected by a communication difficulty such as aphasia, apraxia of speech or dysarthria due to an acquired brain injury or neurological condition Speech and Language Therapy can help."
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/p[2]/#text",
+  "text": "By using a range of techniques, you can maximise your potential and minimise frustration, limiting the difficulties you may be experiencing with communication."
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/p[3]/#text",
+  "text": "My approach is person centred and tailored according to your needs. I also specialise in Solution Focused Practice – an empowering, encouraging and effective talking therapy – which is used both as a stand alone approach as well as alongside speech and language therapy techniques."
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/p[4]/#text",
+  "text": "As a highly specialist Speech and Language Therapist, with 18 years of extensive experience working with adults in NHS and independent settings, I can help you achieve your aims. I now work solely in private practice."
+ },
+ {
+  "tag": "h3",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/h3[1]/#text",
+  "text": "Speech and Language Therapy"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/p[1]/#text",
+  "text": "Communication is at the heart of each human interaction and can be affected by conditions such as stroke, brain injury or a progressive neurological condition. Speech and Language Therapy helps improve communication and reduces the negative impact of a communication difficulty."
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/a[1]/#text",
+  "text": "Learn more"
+ },
+ {
+  "tag": "h3",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/h3[1]/#text",
+  "text": "Solution Focused Practice"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[2]/div[1]/p[1]/#text",
+  "text": "Solution Focused Practice or Solution Focused Brief Therapy is an empowering, empathetic and effective talking therapy. The approach encourages people to notice what is working rather than focusing on the problem, difficulties or decision they face."
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[2]/div[3]/a[1]/#text",
+  "text": "Learn more"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/span[1]/span[1]/#text",
+  "text": ""
+ },
+ {
+  "tag": "h4",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[2]/div[1]/div[1]/h4[1]/#text",
+  "text": "I cannot recommend her highly enough."
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[2]/div[1]/div[1]/p[1]/#text",
+  "text": "“I was unlucky enough to have a major stroke during an operation, but then lucky enough to have Susannah as my speech therapist. She is a warm and encouraging person but utterly professional, quite rightly demanding (because that’s how progress is made) and endlessly thoughtful and inventive. And when she thought she had done all that could be done, it was she who gently brought our sessions to an end.”"
+ },
+ {
+  "tag": "strong",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[2]/div[1]/div[1]/p[2]/strong[1]/#text",
+  "text": "JVL"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[3]/div[2]/div[1]/div[1]/span[1]/span[1]/#text",
+  "text": ""
+ },
+ {
+  "tag": "h4",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[3]/div[2]/div[1]/div[2]/div[1]/h4[1]/#text",
+  "text": "Susannah’s experience came with warmth and sensitivity."
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[3]/div[2]/div[1]/div[2]/div[1]/p[1]/#text",
+  "text": "“She helped my father immensely with his speech difficulties following a major stroke. You could see a difference from the very first visit, and it made a great improvement to his outlook on life. I would highly recommend Susannah to any adult who finds themselves in a similar situation.”"
+ },
+ {
+  "tag": "strong",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[3]/div[2]/div[1]/div[2]/div[1]/p[2]/strong[1]/#text",
+  "text": "CC"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[3]/div[2]/div[2]/div[1]/span[1]/span[1]/#text",
+  "text": ""
+ },
+ {
+  "tag": "h4",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[3]/div[2]/div[2]/div[2]/div[1]/h4[1]/#text",
+  "text": "Susannah is quite simply the best speech therapist we have found."
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[3]/div[2]/div[2]/div[2]/div[1]/p[1]/#text",
+  "text": "“Following my mother’s stroke Susannah effortlessly engaged with her and, in a highly professional, structured, stimulating, but yet also extremely personal way, brought my mother’s voice back to us.”"
+ },
+ {
+  "tag": "strong",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[3]/div[2]/div[2]/div[2]/div[1]/p[2]/strong[1]/#text",
+  "text": "Mr. R."
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[3]/div[2]/div[3]/div[1]/span[1]/span[1]/#text",
+  "text": ""
+ },
+ {
+  "tag": "h4",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[3]/div[2]/div[3]/div[2]/div[1]/h4[1]/#text",
+  "text": "I would certainly recommend Susannah as a speech therapist."
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[3]/div[2]/div[3]/div[2]/div[1]/p[1]/#text",
+  "text": "Susannah Stobart came to us after my husband had a stroke. He got on with her immediately as she was very positive and able to help him with his comprehension of what had happened to him and even made him laugh.”"
+ },
+ {
+  "tag": "strong",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[3]/div[2]/div[3]/div[2]/div[1]/p[2]/strong[1]/#text",
+  "text": "HW"
+ },
+ {
+  "tag": "h2",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[2]/div[1]/div[1]/h2[1]/#text",
+  "text": "Reach Out Today"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[2]/div[2]/div[1]/p[1]/#text",
+  "text": "Interested in learning more about how these services can support your speech and language needs? Get in touch to schedule a consultation or ask any questions you may have."
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[2]/div[3]/a[1]/#text",
+  "text": "Get in Touch"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/#text",
+  "text": "Speech and Language Therapy sessions work best face to face. For those who wish to be seen face to face and are unable to travel themselves I am available to travel to appointments in Didcot, Wallingford, Oxford, Abingdon, Henley, Reading, Goring, Pangbourne and other towns and villages across Oxfordshire and West Berkshire."
+ },
+ {
+  "tag": "h5",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/h5[1]/#text",
+  "text": "Explore Our Services"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/p[1]/#text",
+  "text": "About"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[3]/div[1]/p[1]/#text",
+  "text": "Speech & Language Therapy"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/p[1]/#text",
+  "text": "Solution Focused Practice"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[5]/div[1]/p[1]/#text",
+  "text": "Pricing and Contact"
+ },
+ {
+  "tag": "h5",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[6]/div[1]/h5[1]/#text",
+  "text": "Stay Informed"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[7]/div[1]/p[1]/#text",
+  "text": "Read the blog"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[8]/div[1]/p[1]/#text",
+  "text": "Upcoming workshops"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/p[1]/span[1]/#text",
+  "text": "© 2025 S. Stobart | web services Joel Marks | carbon neutral hosting"
+ }
+]

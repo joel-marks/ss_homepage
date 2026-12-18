@@ -1,0 +1,60 @@
+a         	hello@susannahstobart.co.uk
+a         	07897 246800
+a         	South Oxfordshire, OX11 9AX
+a         	hello@susannahstobart.co.uk
+a         	07897 246800
+a         	South Oxfordshire, OX11 9AX
+p         	Speech & Language Therapy
+p         	Solution Focused Practice
+a         	Home
+a         	About
+a         	Speech and Language Therapy
+a         	Solution Focused Practice
+a         	Blog
+a         	Contact and Fees
+a         	Home
+a         	About
+a         	Speech and Language Therapy
+a         	Solution Focused Practice
+a         	Blog
+a         	Contact and Fees
+h1        	Oxfordshire based Speech and Language Therapy
+p         	I am a Specialist
+a         	Speech and Language Therapist
+p         	based in Oxfordshire. After studying at Oxford University I started a career working in the pharmaceutical industry. However, in my late 20’s, my husband experienced a severe brain injury causing communication difficulties. This led me to retrain as an SLT, obtaining a
+a         	Master’s degree in Speech and Language Therapy (SLT), from University College London
+p         	in 1997.
+p         	I have developed my skills and expertise over more than 18 years in a range of NHS settings including:
+li        	Oxfordshire Stroke Rehabilitation Centre, Abingdon
+li        	Oxford Centre for Enablement
+li        	Battle Hospital, Reading
+li        	Rivermead Rehabilitation Centre, Oxford
+p         	Prior to moving to private practice in 2022, I was Clinical Lead for Speech and Language Therapy at the
+a         	Oxfordshire Stroke Rehabilitation Unit
+p         	.
+p         	Over the past 10 years I have developed an interest in
+a         	Solution Focused Practice
+p         	which I use in conjunction with evidence-based Speech and Language Therapy treatments and as a stand alone therapy. This supports and reinforces the person-centred approach, in all aspects of my work, and I tailor therapy to each individual’s needs.
+p         	I aim to maximise each client’s potential and minimise their frustration, as well as limit difficulties experienced by those around them.
+p         	I strive to offer a warm, professional and individualised approach for communication or swallowing difficulties. Not only do I work with clients but also their partners, families and friends to help support and maximise an individual’s communication and participation in a more holistic approach.
+h2        	Testimonials from Professional Colleagues
+span      	
+p         	Emma
+p         	Physiotherapist
+h4        	Susannah is a highly specialist clinician
+p         	Her work is driven by evidence based practice. She is a passionate and caring individual who places the patient at the centre of her work, striving to achieve the best outcome for them.
+span      	
+p         	Kavita
+p         	Dietitian
+h4        	Susannah empowers clients to find their voice.
+p         	Susannah is a passionate advocate for clients with communication difficulties, empowering clients to find their voice by whatever means possible.
+p         	Speech and Language Therapy sessions work best face to face. For those who wish to be seen face to face and are unable to travel themselves I am available to travel to appointments in Didcot, Wallingford, Oxford, Abingdon, Henley, Reading, Goring, Pangbourne and other towns and villages across Oxfordshire and West Berkshire.
+h5        	Explore Our Services
+p         	About
+p         	Speech & Language Therapy
+p         	Solution Focused Practice
+p         	Pricing and Contact
+h5        	Stay Informed
+p         	Read the blog
+p         	Upcoming workshops
+span      	© 2025 S. Stobart | web services Joel Marks | carbon neutral hosting

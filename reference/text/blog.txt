@@ -1,0 +1,55 @@
+a         	hello@susannahstobart.co.uk
+a         	07897 246800
+a         	South Oxfordshire, OX11 9AX
+a         	hello@susannahstobart.co.uk
+a         	07897 246800
+a         	South Oxfordshire, OX11 9AX
+p         	Speech & Language Therapy
+p         	Solution Focused Practice
+a         	Home
+a         	About
+a         	Speech and Language Therapy
+a         	Solution Focused Practice
+a         	Blog
+a         	Contact and Fees
+a         	Home
+a         	About
+a         	Speech and Language Therapy
+a         	Solution Focused Practice
+a         	Blog
+a         	Contact and Fees
+h2        	Blog
+a         	What’s in a Word
+span      	Jun 26, 2025
+p         	I think about words a lot. That’s my job! In fact, a crucial part in both my work as a Speech and Language Therapy and Solution Focused practitioner. However, my thoughts for this blog were inspired by hearing of a novel word on the news. Have you heard of the term...
+a         	read more
+a         	Finding a ‘Bridge Over Troubled Waters’
+span      	Jul 25, 2023
+p         	I was working recently with a client, not long retired from the music production industry, who has an aphasia following a significant stroke. The title of the song, Bridge Over Troubled Waters, written by Simon and Garfunkel seemed highly appropriate in the context of...
+a         	read more
+a         	Don’t Worry, Be Happy
+span      	Oct 14, 2024
+p         	In just over two weeks, I will be co-delivering a training course on Solution Focused Brief Therapy (SFBT), with Kidge Burns. SFBT is widely used in counselling and coaching to help individuals achieve desired changes in their lives. However, it can also be highly...
+a         	read more
+a         	‘Let’s Get Loud’
+span      	Mar 19, 2023
+p         	Another song title seems appropriate to use after the LSVT Loud® therapy I have been delivering this week. Even more appropriate given my client is a keen collector of vinyl records. Although I am not sure Jennifer Lopez and Let’s Get Loud, released in 1999 will be in...
+a         	read more
+a         	Mind the Gap – bridging the lack of communication therapy in Oxfordshire and beyond
+span      	Feb 13, 2024
+p         	Speech and Language Therapists play a pivotal role in addressing a spectrum of issues, from speech production to managing swallowing difficulties, known as Dysphagia. However, the demand for Dysphagia treatment has surged over the years, overshadowing the attention to...
+a         	read more
+a         	“It ain’t what you do it’s the way that you do it”
+span      	Feb 9, 2023
+p         	At first glance the song ‘It ain’t what you do it’s the way that you do it’, by Bananarama and Fun Boy Three, seems to be a long way from my work as a speech and language therapist. That is, until you consider it in the context of how words and speech can sound....
+a         	read more
+p         	Speech and Language Therapy sessions work best face to face. For those who wish to be seen face to face and are unable to travel themselves I am available to travel to appointments in Didcot, Wallingford, Oxford, Abingdon, Henley, Reading, Goring, Pangbourne and other towns and villages across Oxfordshire and West Berkshire.
+h5        	Explore Our Services
+p         	About
+p         	Speech & Language Therapy
+p         	Solution Focused Practice
+p         	Pricing and Contact
+h5        	Stay Informed
+p         	Read the blog
+p         	Upcoming workshops
+span      	© 2025 S. Stobart | web services Joel Marks | carbon neutral hosting

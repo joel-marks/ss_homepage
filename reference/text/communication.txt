@@ -1,0 +1,59 @@
+a         	hello@susannahstobart.co.uk
+a         	07897 246800
+a         	South Oxfordshire, OX11 9AX
+a         	hello@susannahstobart.co.uk
+a         	07897 246800
+a         	South Oxfordshire, OX11 9AX
+p         	Speech & Language Therapy
+p         	Solution Focused Practice
+a         	Home
+a         	About
+a         	Speech and Language Therapy
+a         	Solution Focused Practice
+a         	Blog
+a         	Contact and Fees
+a         	Home
+a         	About
+a         	Speech and Language Therapy
+a         	Solution Focused Practice
+a         	Blog
+a         	Contact and Fees
+h1        	Communication
+p         	Communication is at the heart of each human interaction and can be affected, in adults, by conditions such as stroke, brain injury or a progressive neurological condition. In addition, communication difficulties which occur during childhood, such as stammering, may persist in adults.
+p         	Changes to the way a person speaks or understands language can limit a person’s ability to have their say and be heard in conversations. The ramifications to the individual, their family and social network can be significant.
+p         	I have experience of treating conditions that affect speech and language including:
+li        	Stroke rehabilitation including aphasia, dysarthria and apraxia of speech
+li        	Brain injury
+li        	Progressive neurological conditions, including Parkinson’s Disease and Parkinson’s Plus disorders using LSVT Loud®, as a certified Clinician
+li        	Adult stammering
+li        	Selective Mutism in older teenagers
+p         	Speech and Language Therapy helps improve communication and reduces the negative impact of a communication difficulty. Crucially, it also helps to restore confidence.
+p         	Since much of our social interaction involves speaking and listening, my therapy programme can involve working directly with the client and the people who are involved in their life.
+p         	Therapy can be provided in your home, workplace or via video link.
+h1        	Eating and Swallowing Difficulties
+p         	Dysphagia, the medical term for eating and swallowing difficulties, can affect a person’s mouth and/or throat, leading to changes in their ability to eat or drink safely. In addition, it can diminish the pleasure of eating and affect the social aspect of meals.
+p         	This can occur in a variety of conditions including stroke and progressive neurological conditions.
+p         	I can provide dysphagia assessments with management options including swallowing strategies, exercises and diet modifications as appropriate.
+p         	It is important that if you notice any changes to your ability to eat or drink you contact your GP.
+span      	
+p         	“Thank you so much for all the support you’ve given my wife with her speech over the last seven months. It’s been fantastic – she’s been making amazing progress and your therapy sessions with her have been so important and helpful for this.”
+strong    	– AC
+span      	
+p         	“Oh she’s so good and I really like her. I am getting better because she keeps it slow, just right for me”
+strong    	– NB
+span      	
+p         	Susannah has been working with my husband and me for nearly a year now, following his stroke and resulting aphasia. She has quite frankly been a lifeline for us both. We were utterly devastated by the stroke as we were contemplating a very different retirement. Our daughter found Susannah and thank goodness she did. She is kind, patient, great fun and empathetic and has helped guide us as a couple to cope with the difficulties you both experience following a life changing event. Our sessions have changed as his ability to communicate has improved and we have come a long way. Each week we feel uplifted, recharged and motivated to work on something new. Her sessions are much more than speech therapy, she provides us with ways to get round difficulties and to remain positive. We cannot recommend her highly enough.
+strong    	– RB
+span      	
+p         	“I just wanted to let you know the past two weeks have been more positive with my speech and I am coming away from conversations feeling a lot more happy! Thank you for your time, it really has been a massive help.”
+h4        	– BH
+p         	Speech and Language Therapy sessions work best face to face. For those who wish to be seen face to face and are unable to travel themselves I am available to travel to appointments in Didcot, Wallingford, Oxford, Abingdon, Henley, Reading, Goring, Pangbourne and other towns and villages across Oxfordshire and West Berkshire.
+h5        	Explore Our Services
+p         	About
+p         	Speech & Language Therapy
+p         	Solution Focused Practice
+p         	Pricing and Contact
+h5        	Stay Informed
+p         	Read the blog
+p         	Upcoming workshops
+span      	© 2025 S. Stobart | web services Joel Marks | carbon neutral hosting

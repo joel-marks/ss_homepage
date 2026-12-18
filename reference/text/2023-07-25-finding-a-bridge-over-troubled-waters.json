@@ -1,0 +1,322 @@
+[
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]/#text",
+  "text": "hello@susannahstobart.co.uk"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]/#text",
+  "text": "07897 246800"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]/#text",
+  "text": "South Oxfordshire, OX11 9AX"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]/#text",
+  "text": "hello@susannahstobart.co.uk"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]/#text",
+  "text": "07897 246800"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[3]/a[1]/#text",
+  "text": "South Oxfordshire, OX11 9AX"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/p[1]/#text",
+  "text": "Speech & Language Therapy"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/p[1]/#text",
+  "text": "Solution Focused Practice"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]/#text",
+  "text": "Home"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]/#text",
+  "text": "About"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]/#text",
+  "text": "Speech and Language Therapy"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[4]/a[1]/#text",
+  "text": "Solution Focused Practice"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[5]/a[1]/#text",
+  "text": "Blog"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/nav[1]/ul[1]/li[6]/a[1]/#text",
+  "text": "Contact and Fees"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]/#text",
+  "text": "Home"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]/#text",
+  "text": "About"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[3]/a[1]/#text",
+  "text": "Speech and Language Therapy"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[4]/a[1]/#text",
+  "text": "Solution Focused Practice"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[5]/a[1]/#text",
+  "text": "Blog"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/header[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[6]/a[1]/#text",
+  "text": "Contact and Fees"
+ },
+ {
+  "tag": "h1",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/#text",
+  "text": "Finding a ‘Bridge Over Troubled Waters’"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/span[1]/#text",
+  "text": "Jul 25, 2023"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/p[1]/#text",
+  "text": "I was working recently with a client, not long retired from the music production industry, who has an aphasia following a significant stroke. The title of the song, Bridge Over Troubled Waters, written by Simon and Garfunkel seemed highly appropriate in the context of the challenges he and his wife were facing, when their communication broke down. They were hitting troubled water on a regular basis."
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/p[2]/#text",
+  "text": "These situations are all too common for people with speech and language problems such as aphasia , apraxia of speech or severe dysarthria, as well as for the people with whom they communicate. How to best find a ‘bridge’ when a disruption in the normally smooth flowing conversation is encountered? These disturbances to the naturally occurring turn-taking patterns of communication can be caused for many reasons: a misunderstanding, a word finding difficulty, use of jargon that leaves a listener confused or maybe speech that is distorted to the point it becomes unintelligible."
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/p[3]/#text",
+  "text": "What type or style of bridge to build will depend on each person’s abilities. However, broadly speaking, when working with clients my work as a Speech and Language Therapist will focus on two areas:"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[1]/#text",
+  "text": "therapy to support the client in building their ‘own bridges’ when they notice or experience trouble understanding someone or conveying their message and/or"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[1]/li[2]/#text",
+  "text": "training the people who interact regularly with the person, often termed in research literature as their ‘communication or conversation partners’."
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/p[4]/#text",
+  "text": "Where a client builds their own bridge or crossing, strategies might include the use of gesture, writing key words, drawing or where possible talking around the area of trouble to convey meaning in another way. These strategies sound so simple but may require encouragement to adopt unfamiliar approaches to participate within conversation."
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/p[5]/#text",
+  "text": "Communication partners also enter new territory when coping with the aftermath of a diagnosis such as Stroke. It takes time, knowledge and practice to find ways to best to support their family member or friend. Putting in the scaffolding to ensure the bridge is steady and creating bridges, when needed, can have such a positive impact on holding conversations and bring relief to all involved."
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/p[6]/#text",
+  "text": "These bridges might include:"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[2]/li[1]/#text",
+  "text": "understanding the nature of the communication difficulties and so adjusting expectations"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[2]/li[2]/#text",
+  "text": "the communication partner might need to modify how they speak, in terms of the complexity of their language and rate of speech"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[2]/li[3]/#text",
+  "text": "adopting alternative communication practices by using materials such as pictures, photos or writing key words, to ensure their message is delivered and understood"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[2]/li[4]/#text",
+  "text": "negotiating or being aware of when to allow more time and when to offer a suggestion"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[2]/li[5]/#text",
+  "text": "eliminating environmental barriers such as background noise"
+ },
+ {
+  "tag": "li",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/ul[2]/li[6]/#text",
+  "text": "being empathetic and supportive to help foster a positive communication environment."
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/p[7]/#text",
+  "text": "So whether people find ways around the troubled water, build stepping stones across or create beautiful bridges, the outcome will enable the person with the communication difficulty to participate more fully and enable conversations to flow again."
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/span[1]/a[1]/span[1]/#text",
+  "text": "←"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/span[1]/a[1]/span[2]/#text",
+  "text": "‘Let’s Get Loud’"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/span[2]/a[1]/span[1]/#text",
+  "text": "Mind the Gap – bridging the lack of communication therapy in Oxfordshire and beyond"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/span[2]/a[1]/span[2]/#text",
+  "text": "→"
+ },
+ {
+  "tag": "h2",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/h2[1]/#text",
+  "text": "Related Posts"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/h2[1]/a[1]/#text",
+  "text": "What’s in a Word"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/p[1]/span[1]/#text",
+  "text": "Jun 26, 2025"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/div[1]/p[1]/#text",
+  "text": "I think about words a lot. That’s my job! In fact, a crucial part in both my work as a Speech and..."
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/article[1]/div[1]/a[1]/#text",
+  "text": "read more"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/article[1]/h2[1]/a[1]/#text",
+  "text": "Don’t Worry, Be Happy"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/article[1]/p[1]/span[1]/#text",
+  "text": "Oct 14, 2024"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/article[1]/div[1]/div[1]/p[1]/#text",
+  "text": "In just over two weeks, I will be co-delivering a training course on Solution Focused Brief..."
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[2]/article[1]/div[1]/a[1]/#text",
+  "text": "read more"
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[3]/article[1]/h2[1]/a[1]/#text",
+  "text": "Mind the Gap – bridging the lack of communication therapy in Oxfordshire and beyond"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[3]/article[1]/p[1]/span[1]/#text",
+  "text": "Feb 13, 2024"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[3]/article[1]/div[1]/div[1]/p[1]/#text",
+  "text": "Speech and Language Therapists play a pivotal role in addressing a spectrum of issues, from speech..."
+ },
+ {
+  "tag": "a",
+  "path": "div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[3]/article[1]/div[1]/a[1]/#text",
+  "text": "read more"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/p[1]/#text",
+  "text": "Speech and Language Therapy sessions work best face to face. For those who wish to be seen face to face and are unable to travel themselves I am available to travel to appointments in Didcot, Wallingford, Oxford, Abingdon, Henley, Reading, Goring, Pangbourne and other towns and villages across Oxfordshire and West Berkshire."
+ },
+ {
+  "tag": "h5",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/h5[1]/#text",
+  "text": "Explore Our Services"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]/p[1]/#text",
+  "text": "About"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[3]/div[1]/p[1]/#text",
+  "text": "Speech & Language Therapy"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/p[1]/#text",
+  "text": "Solution Focused Practice"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[5]/div[1]/p[1]/#text",
+  "text": "Pricing and Contact"
+ },
+ {
+  "tag": "h5",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[6]/div[1]/h5[1]/#text",
+  "text": "Stay Informed"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[7]/div[1]/p[1]/#text",
+  "text": "Read the blog"
+ },
+ {
+  "tag": "p",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[1]/div[2]/div[8]/div[1]/p[1]/#text",
+  "text": "Upcoming workshops"
+ },
+ {
+  "tag": "span",
+  "path": "div[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/p[1]/span[1]/#text",
+  "text": "© 2025 S. Stobart | web services Joel Marks | carbon neutral hosting"
+ }
+]

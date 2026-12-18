@@ -1,0 +1,54 @@
+a         	hello@susannahstobart.co.uk
+a         	07897 246800
+a         	South Oxfordshire, OX11 9AX
+a         	hello@susannahstobart.co.uk
+a         	07897 246800
+a         	South Oxfordshire, OX11 9AX
+p         	Speech & Language Therapy
+p         	Solution Focused Practice
+a         	Home
+a         	About
+a         	Speech and Language Therapy
+a         	Solution Focused Practice
+a         	Blog
+a         	Contact and Fees
+a         	Home
+a         	About
+a         	Speech and Language Therapy
+a         	Solution Focused Practice
+a         	Blog
+a         	Contact and Fees
+h1        	Mind the Gap – bridging the lack of communication therapy in Oxfordshire and beyond
+span      	Feb 13, 2024
+p         	Speech and Language Therapists play a pivotal role in addressing a spectrum of issues, from speech production to managing swallowing difficulties, known as Dysphagia. However, the demand for Dysphagia treatment has surged over the years, overshadowing the attention to communication disorders.
+p         	Despite the pressing need for speech therapy for conditions like Aphasia, Dysarthria, Apraxia of Speech, or acquired stammer, resource constraints and staffing shortages in the NHS often prioritise more immediate medical concerns. Unfortunately, this can lead to prolonged wait times, leaving individuals with communication difficulties side-lined.
+p         	While communication challenges may not be life-threatening, they profoundly impact an individual’s quality of life. From hindering job prospects to causing emotional distress and isolation, the repercussions are far-reaching. As a result, timely intervention and access to Speech and Language Therapy are imperative for improving communication and confidence.
+p         	In Oxfordshire and the surrounding areas in the Thames Valley, the demand for speech therapy services extends beyond NHS provisions. Independent practitioners, such as my services in Speech Therapy Solutions, are filling the gap, offering specialised care for individuals affected by Stroke, brain injury, or progressive conditions like Parkinson’s Disease or PSP. Embracing a collaborative approach, I work in tandem with NHS colleagues, when requested, to ensure optimal and timely care for our clients.
+p         	In Oxfordshire, the NHS landscape of speech therapy remains largely focused on Dysphagia management. I look forward to helping people ‘bridge’ the communication gaps.
+span      	←
+span      	Finding a ‘Bridge Over Troubled Waters’
+span      	Don’t Worry, Be Happy
+span      	→
+h2        	Related Posts
+a         	What’s in a Word
+span      	Jun 26, 2025
+p         	I think about words a lot. That’s my job! In fact, a crucial part in both my work as a Speech and...
+a         	read more
+a         	Don’t Worry, Be Happy
+span      	Oct 14, 2024
+p         	In just over two weeks, I will be co-delivering a training course on Solution Focused Brief...
+a         	read more
+a         	Finding a ‘Bridge Over Troubled Waters’
+span      	Jul 25, 2023
+p         	I was working recently with a client, not long retired from the music production industry, who has...
+a         	read more
+p         	Speech and Language Therapy sessions work best face to face. For those who wish to be seen face to face and are unable to travel themselves I am available to travel to appointments in Didcot, Wallingford, Oxford, Abingdon, Henley, Reading, Goring, Pangbourne and other towns and villages across Oxfordshire and West Berkshire.
+h5        	Explore Our Services
+p         	About
+p         	Speech & Language Therapy
+p         	Solution Focused Practice
+p         	Pricing and Contact
+h5        	Stay Informed
+p         	Read the blog
+p         	Upcoming workshops
+span      	© 2025 S. Stobart | web services Joel Marks | carbon neutral hosting

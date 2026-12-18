@@ -1,0 +1,64 @@
+a         	hello@susannahstobart.co.uk
+a         	07897 246800
+a         	South Oxfordshire, OX11 9AX
+a         	hello@susannahstobart.co.uk
+a         	07897 246800
+a         	South Oxfordshire, OX11 9AX
+p         	Speech & Language Therapy
+p         	Solution Focused Practice
+a         	Home
+a         	About
+a         	Speech and Language Therapy
+a         	Solution Focused Practice
+a         	Blog
+a         	Contact and Fees
+a         	Home
+a         	About
+a         	Speech and Language Therapy
+a         	Solution Focused Practice
+a         	Blog
+a         	Contact and Fees
+h1        	Solution Focused Practice
+p         	Solution Focused or Solution Focused Brief Therapy (SFBT) is an empowering, encouraging and effective talking therapy. Susannah offers Solution Focused sessions through her sister website at
+a         	Re-find Your Way
+p         	.
+p         	Solution Focused practice first developed as a counselling approach within family-therapy. However, it is now a therapy of choice within many areas including but not limited to:
+li        	mental health support work
+li        	health and social care settings
+li        	trauma recovery
+li        	relationship and bereavement counselling
+li        	school and higher education settings for student support
+li        	employee assistance programmes
+p         	Its application has also extended beyond therapy into organisational development, career and sports coaching.
+h4        	Empowering Change Through Solution Focused Conversations
+h1        	Why Choose Solutions Focused Practice?
+p         	Solution focused practice is respectful and believes that you, the client, are the expert in your own life. If you are considering engaging a therapist or coach, you will have something in your life you wish to overcome, improve or ‘talk through’. Through careful listening and questioning, I will help you to develop a clear vision of how you would prefer your life to be.
+p         	The approach encourages you to notice what is working, rather than focusing on the problem or difficulties. Through our conversation I will support you to identify and build on your strengths and resources to move towards your hoped-for outcome.
+span      	
+span      	How Many Sessions?
+p         	I support you to achieve your hoped-for-change, as efficiently and effectively as possible. You may only need one session or wish to continue for 10 or more. There is no prescribed therapeutic ‘dose.’
+span      	
+span      	Delivery
+p         	SF sessions can be carried out face-to-face, in your own home, by phone, or via zoom. These can be 1:1 or groupwork.
+span      	
+span      	Experience
+p         	I am an accredited practitioner with the UK Association of Solution Focused Practitioners (UKASFP) and the International Alliance of Solution Focused Training Institutes (IASTI). I undertake regular training and supervision in the use of Solution Focused practice and currently use this approach for counselling, coaching and in my work as a
+a         	Speech and Language Therapist
+p         	.
+p         	I work for Green Tree Therapy as a freelance Solution Focused Practitioner.
+span      	
+p         	Susannah is very professional and has an easy and straightforward manner. She has a questioning style which forces me to think about the response. I found it easier for me to get to the root of things that way. Susannah always produces a small report after each session which I value to keep me on track. I would recommend Susannah.
+strong    	– Mr. H., Wallingford
+h2        	Solution-Focused Brief Therapy Training
+p         	Susannah offers regular two day online introductory course and one day refresher courses.
+a         	Find out more
+p         	Speech and Language Therapy sessions work best face to face. For those who wish to be seen face to face and are unable to travel themselves I am available to travel to appointments in Didcot, Wallingford, Oxford, Abingdon, Henley, Reading, Goring, Pangbourne and other towns and villages across Oxfordshire and West Berkshire.
+h5        	Explore Our Services
+p         	About
+p         	Speech & Language Therapy
+p         	Solution Focused Practice
+p         	Pricing and Contact
+h5        	Stay Informed
+p         	Read the blog
+p         	Upcoming workshops
+span      	© 2025 S. Stobart | web services Joel Marks | carbon neutral hosting

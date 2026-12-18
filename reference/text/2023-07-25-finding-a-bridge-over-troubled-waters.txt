@@ -1,0 +1,64 @@
+a         	hello@susannahstobart.co.uk
+a         	07897 246800
+a         	South Oxfordshire, OX11 9AX
+a         	hello@susannahstobart.co.uk
+a         	07897 246800
+a         	South Oxfordshire, OX11 9AX
+p         	Speech & Language Therapy
+p         	Solution Focused Practice
+a         	Home
+a         	About
+a         	Speech and Language Therapy
+a         	Solution Focused Practice
+a         	Blog
+a         	Contact and Fees
+a         	Home
+a         	About
+a         	Speech and Language Therapy
+a         	Solution Focused Practice
+a         	Blog
+a         	Contact and Fees
+h1        	Finding a ‘Bridge Over Troubled Waters’
+span      	Jul 25, 2023
+p         	I was working recently with a client, not long retired from the music production industry, who has an aphasia following a significant stroke. The title of the song, Bridge Over Troubled Waters, written by Simon and Garfunkel seemed highly appropriate in the context of the challenges he and his wife were facing, when their communication broke down. They were hitting troubled water on a regular basis.
+p         	These situations are all too common for people with speech and language problems such as aphasia , apraxia of speech or severe dysarthria, as well as for the people with whom they communicate. How to best find a ‘bridge’ when a disruption in the normally smooth flowing conversation is encountered? These disturbances to the naturally occurring turn-taking patterns of communication can be caused for many reasons: a misunderstanding, a word finding difficulty, use of jargon that leaves a listener confused or maybe speech that is distorted to the point it becomes unintelligible.
+p         	What type or style of bridge to build will depend on each person’s abilities. However, broadly speaking, when working with clients my work as a Speech and Language Therapist will focus on two areas:
+li        	therapy to support the client in building their ‘own bridges’ when they notice or experience trouble understanding someone or conveying their message and/or
+li        	training the people who interact regularly with the person, often termed in research literature as their ‘communication or conversation partners’.
+p         	Where a client builds their own bridge or crossing, strategies might include the use of gesture, writing key words, drawing or where possible talking around the area of trouble to convey meaning in another way. These strategies sound so simple but may require encouragement to adopt unfamiliar approaches to participate within conversation.
+p         	Communication partners also enter new territory when coping with the aftermath of a diagnosis such as Stroke. It takes time, knowledge and practice to find ways to best to support their family member or friend. Putting in the scaffolding to ensure the bridge is steady and creating bridges, when needed, can have such a positive impact on holding conversations and bring relief to all involved.
+p         	These bridges might include:
+li        	understanding the nature of the communication difficulties and so adjusting expectations
+li        	the communication partner might need to modify how they speak, in terms of the complexity of their language and rate of speech
+li        	adopting alternative communication practices by using materials such as pictures, photos or writing key words, to ensure their message is delivered and understood
+li        	negotiating or being aware of when to allow more time and when to offer a suggestion
+li        	eliminating environmental barriers such as background noise
+li        	being empathetic and supportive to help foster a positive communication environment.
+p         	So whether people find ways around the troubled water, build stepping stones across or create beautiful bridges, the outcome will enable the person with the communication difficulty to participate more fully and enable conversations to flow again.
+span      	←
+span      	‘Let’s Get Loud’
+span      	Mind the Gap – bridging the lack of communication therapy in Oxfordshire and beyond
+span      	→
+h2        	Related Posts
+a         	What’s in a Word
+span      	Jun 26, 2025
+p         	I think about words a lot. That’s my job! In fact, a crucial part in both my work as a Speech and...
+a         	read more
+a         	Don’t Worry, Be Happy
+span      	Oct 14, 2024
+p         	In just over two weeks, I will be co-delivering a training course on Solution Focused Brief...
+a         	read more
+a         	Mind the Gap – bridging the lack of communication therapy in Oxfordshire and beyond
+span      	Feb 13, 2024
+p         	Speech and Language Therapists play a pivotal role in addressing a spectrum of issues, from speech...
+a         	read more
+p         	Speech and Language Therapy sessions work best face to face. For those who wish to be seen face to face and are unable to travel themselves I am available to travel to appointments in Didcot, Wallingford, Oxford, Abingdon, Henley, Reading, Goring, Pangbourne and other towns and villages across Oxfordshire and West Berkshire.
+h5        	Explore Our Services
+p         	About
+p         	Speech & Language Therapy
+p         	Solution Focused Practice
+p         	Pricing and Contact
+h5        	Stay Informed
+p         	Read the blog
+p         	Upcoming workshops
+span      	© 2025 S. Stobart | web services Joel Marks | carbon neutral hosting

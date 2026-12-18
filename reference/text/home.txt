@@ -1,0 +1,60 @@
+a         	hello@susannahstobart.co.uk
+a         	07897 246800
+a         	South Oxfordshire, OX11 9AX
+a         	hello@susannahstobart.co.uk
+a         	07897 246800
+a         	South Oxfordshire, OX11 9AX
+p         	Speech & Language Therapy
+p         	Solution Focused Practice
+a         	Home
+a         	About
+a         	Speech and Language Therapy
+a         	Solution Focused Practice
+a         	Blog
+a         	Contact and Fees
+a         	Home
+a         	About
+a         	Speech and Language Therapy
+a         	Solution Focused Practice
+a         	Blog
+a         	Contact and Fees
+h1        	Oxfordshire based Speech and Language Therapy
+p         	If you or an adult family member have been affected by a communication difficulty such as aphasia, apraxia of speech or dysarthria due to an acquired brain injury or neurological condition Speech and Language Therapy can help.
+p         	By using a range of techniques, you can maximise your potential and minimise frustration, limiting the difficulties you may be experiencing with communication.
+p         	My approach is person centred and tailored according to your needs. I also specialise in Solution Focused Practice – an empowering, encouraging and effective talking therapy – which is used both as a stand alone approach as well as alongside speech and language therapy techniques.
+p         	As a highly specialist Speech and Language Therapist, with 18 years of extensive experience working with adults in NHS and independent settings, I can help you achieve your aims. I now work solely in private practice.
+h3        	Speech and Language Therapy
+p         	Communication is at the heart of each human interaction and can be affected by conditions such as stroke, brain injury or a progressive neurological condition. Speech and Language Therapy helps improve communication and reduces the negative impact of a communication difficulty.
+a         	Learn more
+h3        	Solution Focused Practice
+p         	Solution Focused Practice or Solution Focused Brief Therapy is an empowering, empathetic and effective talking therapy. The approach encourages people to notice what is working rather than focusing on the problem, difficulties or decision they face.
+a         	Learn more
+span      	
+h4        	I cannot recommend her highly enough.
+p         	“I was unlucky enough to have a major stroke during an operation, but then lucky enough to have Susannah as my speech therapist. She is a warm and encouraging person but utterly professional, quite rightly demanding (because that’s how progress is made) and endlessly thoughtful and inventive. And when she thought she had done all that could be done, it was she who gently brought our sessions to an end.”
+strong    	JVL
+span      	
+h4        	Susannah’s experience came with warmth and sensitivity.
+p         	“She helped my father immensely with his speech difficulties following a major stroke. You could see a difference from the very first visit, and it made a great improvement to his outlook on life. I would highly recommend Susannah to any adult who finds themselves in a similar situation.”
+strong    	CC
+span      	
+h4        	Susannah is quite simply the best speech therapist we have found.
+p         	“Following my mother’s stroke Susannah effortlessly engaged with her and, in a highly professional, structured, stimulating, but yet also extremely personal way, brought my mother’s voice back to us.”
+strong    	Mr. R.
+span      	
+h4        	I would certainly recommend Susannah as a speech therapist.
+p         	Susannah Stobart came to us after my husband had a stroke. He got on with her immediately as she was very positive and able to help him with his comprehension of what had happened to him and even made him laugh.”
+strong    	HW
+h2        	Reach Out Today
+p         	Interested in learning more about how these services can support your speech and language needs? Get in touch to schedule a consultation or ask any questions you may have.
+a         	Get in Touch
+p         	Speech and Language Therapy sessions work best face to face. For those who wish to be seen face to face and are unable to travel themselves I am available to travel to appointments in Didcot, Wallingford, Oxford, Abingdon, Henley, Reading, Goring, Pangbourne and other towns and villages across Oxfordshire and West Berkshire.
+h5        	Explore Our Services
+p         	About
+p         	Speech & Language Therapy
+p         	Solution Focused Practice
+p         	Pricing and Contact
+h5        	Stay Informed
+p         	Read the blog
+p         	Upcoming workshops
+span      	© 2025 S. Stobart | web services Joel Marks | carbon neutral hosting
