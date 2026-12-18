@@ -1,0 +1,167 @@
+/*
+ * Design tokens: the only file in the project that contains literal colour
+ * values, font stacks or sizes (CLAUDE.md, locked stack).
+ *
+ * Values come from docs/design-tokens.md, which records the live value and the
+ * evidence for each. Components reference tokens only.
+ */
+
+@import 'tailwindcss';
+
+@theme {
+  /* Reset: drop Tailwind's default palette, type scale and breakpoints so only
+   * the semantic tokens below exist (CLAUDE.md, locked stack). */
+  --color-*: initial;
+  --font-*: initial;
+  --text-*: initial;
+  --breakpoint-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+
+  /* Breakpoints are Divi's. `lg` (981px) drives the nav swap and all column
+   * stacking. */
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 981px;
+  --breakpoint-xl: 1350px;
+
+  /* Typography */
+  --font-heading: var(--font-heading-face), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-body-face), ui-sans-serif, system-ui, sans-serif;
+  --font-title: var(--font-title-face), ui-sans-serif, system-ui, sans-serif;
+  --default-font-family: var(--font-body);
+
+  /* Fluid scale (CLAUDE.md D1): one clamp() ramp per size, 390px to 1350px. */
+  --text-display: clamp(36px, 1.3359rem + 3.75vw, 72px);
+  --text-display--line-height: 1.15;
+  --text-4xl: clamp(30px, 1.3672rem + 2.0833vw, 50px);
+  --text-4xl--line-height: 1.2;
+  --text-3xl: clamp(24px, 1.3984rem + 0.4167vw, 28px);
+  --text-3xl--line-height: 1.4;
+  --text-2xl: clamp(24px, 1.4492rem + 0.2083vw, 26px);
+  --text-2xl--line-height: 1.3;
+  --text-xl: clamp(20px, 1.1484rem + 0.4167vw, 24px);
+  --text-xl--line-height: 1.4;
+  --text-lg: clamp(18px, 1.0742rem + 0.2083vw, 20px);
+  --text-lg--line-height: 1.75;
+  /* These do not need a ramp: they fit at 390px as they are. */
+  --text-base-lg: 18px;
+  --text-base-lg--line-height: 1.4;
+  --text-base: 18px;
+  --text-base--line-height: 1.4;
+  --text-lead: 17px;
+  --text-lead--line-height: 1.75;
+  --text-body: 16px;
+  --text-body--line-height: 1.75;
+  --text-sm: 14px;
+  --text-sm--line-height: 1.75;
+  /* Ramps from 981px, where the bar appears, so six labels fit on one line. */
+  --text-nav: clamp(15px, 0.6055rem + 0.542vw, 17px);
+  --text-nav--line-height: 1;
+  --text-button: 14px;
+  --text-button--line-height: 1.7;
+  --tracking-title: 1px;
+
+  /* Colour. `brand` and `brand-alt` are the client's blue and purple, kept for
+   * large headings, borders and marks. `accent`, `link`, `muted` and
+   * `muted-text` are the same hues darkened to pass AA behind or as small text
+   * (CLAUDE.md D4, D27; ratios in docs/design-tokens.md §2). */
+  --color-bg: #ffffff;
+  --color-fg: #474747;
+  --color-heading: #0e0c19;
+  --color-heading-alt: #474747;
+  --color-brand: #558bbe;
+  --color-brand-alt: #9877b3;
+  --color-accent: #4279ad;
+  --color-accent-strong: #3c6e9e;
+  --color-on-accent: #ffffff;
+  --color-link: #3c6e9e;
+  --color-muted: #8b66a9;
+  --color-muted-text: #8b66a9;
+  --color-border: rgb(0 0 0 / 0.08);
+  --color-border-card: #bcbcb8;
+
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f4f4f4;
+  --color-surface-sunken: #ededed;
+  --color-surface-feature: #747677;
+  --color-surface-translucent: rgb(255 255 255 / 0.76);
+  --color-field: rgb(255 255 255 / 0.5);
+  --color-header-mobile: #edeeef;
+  --color-fg-mobile-nav: #474747;
+  --color-footer: #757575;
+  --color-footer-panel: #666666;
+  --color-footer-strong: #595959;
+  --color-on-footer-muted: #d1d1d1;
+  --color-error: #8c001a;
+
+  /* Spacing */
+  --spacing: 4px;
+  --space-section: 54px;
+  --space-section-sm: 50px;
+  --space-gutter: 60px;
+  --space-row-y: 54px;
+  --space-module: 30px;
+  --space-title-gap: 40px;
+  --space-col-x: 5.5%;
+  --space-card-y: 60px;
+  --space-card-y-sm: 42px;
+  --space-card-pad: 30px;
+  --space-card-pad-sm: 20px;
+  --space-page-x: 39px;
+  --space-nav-x: 22px;
+  --space-nav-y: 16px;
+  --space-nav-underline-offset: 8px;
+  --space-float: 20px;
+
+  /* Widths and sizes. Container widths include the gutter: 1080 + 2 x 39. */
+  --width-wide: 1158px;
+  --width-default: 1158px;
+  --width-prose: 1098px;
+  --size-logo-w: 510px;
+  --size-logo-h: 90px;
+  /* The decorative quote mark: font size of the “ character (D28). */
+  --size-quote-sm: 86px;
+  --size-quote-md: 127px;
+  --size-quote-lg: 325px;
+  /* The arrow circle in front of a feature item (D28). */
+  --size-marker: 24px;
+  --size-nav-underline: 2px;
+  --size-float: 48px;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius: 6px;
+  --radius-lg: 12px;
+  --radius-pill: 100px;
+
+  /* Shadows */
+  --shadow-card: 0 24px 72px -12px rgb(0 0 0 / 0.12);
+  --shadow-soft: 0 12px 18px -6px rgb(0 0 0 / 0.3);
+  --shadow-sm: 0 12px 18px -15px rgb(0 0 0 / 0.3);
+  --shadow-nav: 0 3px 5px -3px rgb(0 0 0 / 0.3);
+  --shadow-nav-scrolled: 0 1px 2px rgb(0 0 0 / 0.06), 0 12px 28px -12px rgb(0 0 0 / 0.20);
+  --shadow-float: 0 4px 10px -2px rgb(0 0 0 / 0.14), 0 14px 30px -12px rgb(0 0 0 / 0.28);
+}
+
+/* Chrome metrics. `--nav-h` and `--topbar-h` are measured at runtime by
+ * <site-header>; the values here are the no-JS fallback (CLAUDE.md D10). */
+:root {
+  --nav-h: 50px;
+  --topbar-h: 0px;
+  --anchor-offset: calc(var(--nav-h) + 10vh);
+  --duration-chrome: 250ms;
+  --ease-chrome: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (min-width: 981px) {
+  :root {
+    --nav-h: 48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-chrome: 0ms;
+  }
+}
