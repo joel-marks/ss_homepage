@@ -118,6 +118,9 @@
   --width-wide: 1158px;
   --width-default: 1158px;
   --width-prose: 1098px;
+  /* Reading measure for blog post copy (D34). In ch of the 16px body face, so
+   * it is set on a wrapper at body size, not on the larger title. */
+  --measure-reading: 68ch;
   --size-logo-w: 510px;
   --size-logo-h: 90px;
   /* The decorative quote mark: font size of the “ character (D28). */
