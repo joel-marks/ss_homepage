@@ -1,0 +1,53 @@
+---
+/**
+ * Blog posts live at their WordPress date paths, `/2023/03/19/lets-get-loud/`,
+ * so this is a root-level rest route. Astro resolves static routes first.
+ *
+ * prev/next follow WordPress: previous is the older post, next the newer one.
+ */
+import type { GetStaticPaths } from 'astro';
+
+import PostLayout from '../layouts/PostLayout.astro';
+import { formatDate, getPosts, navTitle, postHref, toTeaser } from '../lib/posts';
+import { render } from 'astro:content';
+
+export const getStaticPaths = (async () => {
+  const posts = await getPosts();
+
+  // getPosts() is newest-first; index 0 is the newest.
+  return posts.map((post, index) => {
+    const newer = posts[index - 1];
+    const older = posts[index + 1];
+
+    return {
+      params: { post: post.id },
+      props: {
+        post,
+        prev: older ? { title: navTitle(older), href: postHref(older) } : undefined,
+        next: newer ? { title: navTitle(newer), href: postHref(newer) } : undefined,
+        // The live site relates every post to the three newest others.
+        related: posts
+          .filter((other) => other.id !== post.id)
+          .slice(0, 3)
+          .map((other) => toTeaser(other, { short: true })),
+      },
+    };
+  });
+}) satisfies GetStaticPaths;
+
+const { post, prev, next, related } = Astro.props;
+const { Content } = await render(post);
+---
+
+<PostLayout
+  title={post.data.title}
+  metaTitle={`${navTitle(post)} - Susannah Stobart`}
+  description={post.data.description}
+  date={formatDate(post.data.pubDate)}
+  path={postHref(post)}
+  prev={prev}
+  next={next}
+  related={related}
+>
+  <Content />
+</PostLayout>

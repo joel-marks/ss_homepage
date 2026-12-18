@@ -1,0 +1,127 @@
+---
+/**
+ * Home.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Section from '../components/layout/Section.astro';
+import Row from '../components/layout/Row.astro';
+import Prose from '../components/content/Prose.astro';
+import SectionHeading from '../components/content/SectionHeading.astro';
+import TextImageSection from '../components/content/TextImageSection.astro';
+import Button from '../components/content/Button.astro';
+import ServiceCard from '../components/cards/ServiceCard.astro';
+import TestimonialCard from '../components/cards/TestimonialCard.astro';
+import TestimonialGrid from '../components/cards/TestimonialGrid.astro';
+
+import { images } from '../data/images';
+
+const leadTestimonial = {
+  heading: 'I cannot recommend her highly enough.',
+  quote:
+    '“I was unlucky enough to have a major stroke during an operation, but then lucky enough to have Susannah as my speech therapist. She is a warm and encouraging person but utterly professional, quite rightly demanding (because that’s how progress is made) and endlessly thoughtful and inventive. And when she thought she had done all that could be done, it was she who gently brought our sessions to an end.”',
+  attribution: 'JVL',
+};
+
+const testimonials = [
+  {
+    heading: 'Susannah’s experience came with warmth and sensitivity.',
+    quote:
+      '“She helped my father immensely with his speech difficulties following a major stroke. You could see a difference from the very first visit, and it made a great improvement to his outlook on life. I would highly recommend Susannah to any adult who finds themselves in a similar situation.”',
+    attribution: 'CC',
+  },
+  {
+    heading: 'Susannah is quite simply the best speech therapist we have found.',
+    quote:
+      '“Following my mother’s stroke Susannah effortlessly engaged with her and, in a highly professional, structured, stimulating, but yet also extremely personal way, brought my mother’s voice back to us.”',
+    attribution: 'Mr. R.',
+  },
+  {
+    heading: 'I would certainly recommend Susannah as a speech therapist.',
+    quote:
+      'Susannah Stobart came to us after my husband had a stroke. He got on with her immediately as she was very positive and able to help him with his comprehension of what had happened to him and even made him laugh.”',
+    attribution: 'HW',
+  },
+];
+---
+
+<BaseLayout title="Home - Susannah Stobart" path="/">
+  <TextImageSection
+    heading="Oxfordshire based Speech and Language Therapy"
+    headingLevel={1}
+    image={images.inPractice.src}
+    imageAlt={images.inPractice.alt}
+    imageSide="right"
+  >
+    <Prose>
+      <p>
+        If you or an adult family member have been affected by a communication difficulty such
+        as aphasia, apraxia of speech or dysarthria due to an acquired brain injury or
+        neurological condition Speech and Language Therapy can help.
+      </p>
+      <p>
+        By using a range of techniques, you can maximise your potential and minimise
+        frustration, limiting the difficulties you may be experiencing with communication.
+      </p>
+      <p>
+        My approach is person centred and tailored according to your needs. I also specialise in
+        Solution Focused Practice – an empowering, encouraging and effective talking therapy –
+        which is used both as a stand alone approach as well as alongside speech and language
+        therapy techniques.
+      </p>
+      <p>
+        As a highly specialist Speech and Language Therapist, with 18 years of extensive
+        experience working with adults in NHS and independent settings, I can help you achieve
+        your aims. I now work solely in private practice.
+      </p>
+    </Prose>
+  </TextImageSection>
+
+  <Section background="sunken">
+    <Row cols={[1, 1]} align="stretch">
+      <ServiceCard
+        title="Speech and Language Therapy"
+        text="Communication is at the heart of each human interaction and can be affected by conditions such as stroke, brain injury or a progressive neurological condition. Speech and Language Therapy helps improve communication and reduces the negative impact of a communication difficulty."
+        href="/communication/"
+        linkLabel="Learn more"
+      />
+      <ServiceCard
+        title="Solution Focused Practice"
+        text="Solution Focused Practice or Solution Focused Brief Therapy is an empowering, empathetic and effective talking therapy. The approach encourages people to notice what is working rather than focusing on the problem, difficulties or decision they face."
+        href="/solution-focused-practice/"
+        linkLabel="Learn more"
+        tone="purple"
+      />
+    </Row>
+  </Section>
+
+  {/* Nothing links to this anchor, but it exists on the live site (rule 3). */}
+  <Section id="Testimonials" background="brand-alt">
+    <TestimonialCard {...leadTestimonial} variant="band-lead" headingLevel={2} />
+    <TestimonialGrid
+      items={testimonials}
+      columns={3}
+      variant="band-card"
+      headingLevel={2}
+      class="mt-[var(--space-row-y)]"
+    />
+  </Section>
+
+  <TextImageSection
+    image={images.bubbles.src}
+    imageAlt={images.bubbles.alt}
+    imageSide="left"
+    imageFirst
+    imageWidth={396}
+    cols={[3, 2]}
+  >
+    <SectionHeading size="4xl" align="start" class="mb-4">Reach Out Today</SectionHeading>
+    <Prose>
+      <p>
+        Interested in learning more about how these services can support your speech and
+        language needs? Get in touch to schedule a consultation or ask any questions you may
+        have.
+      </p>
+    </Prose>
+    <Button href="/contact/" align="start" class="mt-[var(--space-card-pad-sm)]">Get in Touch</Button>
+  </TextImageSection>
+</BaseLayout>

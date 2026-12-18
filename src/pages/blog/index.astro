@@ -1,0 +1,24 @@
+---
+/**
+ * Blog index. The live page has no <h1>, so its "Blog" heading becomes one
+ * (CLAUDE.md D18).
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Section from '../../components/layout/Section.astro';
+import SectionHeading from '../../components/content/SectionHeading.astro';
+import PostTeaserList from '../../components/cards/PostTeaserList.astro';
+
+import { getPosts, toTeaser } from '../../lib/posts';
+import { READ_MORE } from '../../data/site';
+
+const posts = (await getPosts()).map((post) => toTeaser(post));
+---
+
+<BaseLayout title="BLOG - Susannah Stobart" path="/blog/">
+  <Section width="prose">
+    <SectionHeading level={1} size="4xl" face="title" color="brand" class="mb-[var(--space-row-y)]">
+      Blog
+    </SectionHeading>
+    <PostTeaserList posts={posts} moreLabel={READ_MORE} columns={3} gap="module" />
+  </Section>
+</BaseLayout>

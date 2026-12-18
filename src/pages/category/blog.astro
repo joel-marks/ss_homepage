@@ -1,0 +1,24 @@
+---
+/**
+ * Category archive, rebuilt at its live URL and styled as the blog index
+ * (CLAUDE.md D16), without the newsletter band (D30).
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Section from '../../components/layout/Section.astro';
+import SectionHeading from '../../components/content/SectionHeading.astro';
+import PostTeaserList from '../../components/cards/PostTeaserList.astro';
+
+import { getPosts, toTeaser } from '../../lib/posts';
+import { CATEGORY_PATH, READ_MORE } from '../../data/site';
+
+const posts = (await getPosts()).map((post) => toTeaser(post, { category: true }));
+---
+
+<BaseLayout title="blog Archives - Susannah Stobart" path={CATEGORY_PATH}>
+  <Section width="prose">
+    <SectionHeading level={1} size="display" align="start" class="mb-[var(--space-title-gap)]">
+      blog
+    </SectionHeading>
+    <PostTeaserList posts={posts} moreLabel={READ_MORE} columns={3} gap="module" />
+  </Section>
+</BaseLayout>

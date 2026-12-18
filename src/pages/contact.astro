@@ -1,0 +1,109 @@
+---
+/**
+ * Contact and fees. "Get in touch" is an <h1> on the live site (CLAUDE.md D18).
+ * The form is new: mechanics from docs/form-snippet.html, wording from D19,
+ * placement from D25 and D26, key and fields from D32.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Section from '../components/layout/Section.astro';
+import Row from '../components/layout/Row.astro';
+import Col from '../components/layout/Col.astro';
+import Prose from '../components/content/Prose.astro';
+import SectionHeading from '../components/content/SectionHeading.astro';
+import ContactForm, { type Field } from '../components/form/ContactForm.astro';
+
+import { EMAIL } from '../data/site';
+
+const fields: Field[] = [
+  {
+    type: 'text',
+    name: 'name',
+    id: 'contact-name',
+    label: 'Name',
+    placeholder: 'Name',
+    required: true,
+    autocomplete: 'name',
+  },
+  {
+    type: 'email',
+    name: 'email',
+    id: 'contact-email',
+    label: 'Email Address',
+    placeholder: 'Email Address',
+    required: true,
+    autocomplete: 'email',
+  },
+  {
+    type: 'textarea',
+    name: 'message',
+    id: 'contact-message',
+    label: 'Message',
+    placeholder: 'Message',
+    required: true,
+    wide: true,
+  },
+];
+---
+
+<BaseLayout title="Contact - Susannah Stobart" path="/contact/">
+  <Section background="subtle">
+    <SectionHeading
+      level={1}
+      size="3xl"
+      face="title"
+      weight="semibold"
+      tracked
+      color="brand"
+      align="start"
+      class="mb-[var(--space-title-gap)]"
+    >
+      Basic Fee Structure
+    </SectionHeading>
+    <Prose>
+      <p>
+        Speech and Language Therapy @ £90 per hour
+      </p>
+      <p>
+        Solution Focused Pratice – @ £70 per hour
+      </p>
+      <p>
+        Travel time will be incur an additional pro rata charge.
+      </p>
+      <p>
+        Full terms and conditions will be provided on request.
+      </p>
+    </Prose>
+  </Section>
+
+  <Section background="sunken">
+    <SectionHeading
+      level={2}
+      size="3xl"
+      face="title"
+      weight="semibold"
+      tracked
+      color="brand"
+      align="start"
+      class="mb-4"
+    >
+      Get in touch
+    </SectionHeading>
+
+    <Row cols={[2, 3]}>
+      <Col>
+        <p class="m-0 mb-2 font-heading text-xl">
+          <a href={`mailto:${EMAIL}`} class="text-link no-underline hover:underline">{EMAIL}</a>
+        </p>
+        <p class="m-0 text-lead">07897 246800<br>South Oxfordshire, OX11 9AX</p>
+      </Col>
+      <Col>
+        <ContactForm
+          formKey="osf_1caea392951b6b13169db3a143cb1ca9"
+          serviceUrl="https://app.opensendform.com"
+          fields={fields}
+          submitLabel="Submit"
+        />
+      </Col>
+    </Row>
+  </Section>
+</BaseLayout>

@@ -1,0 +1,99 @@
+---
+/**
+ * About.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Section from '../components/layout/Section.astro';
+import Prose from '../components/content/Prose.astro';
+import SectionHeading from '../components/content/SectionHeading.astro';
+import TextImageSection from '../components/content/TextImageSection.astro';
+import LogoRow from '../components/content/LogoRow.astro';
+import TestimonialGrid from '../components/cards/TestimonialGrid.astro';
+
+import { images } from '../data/images';
+
+const testimonials = [
+  {
+    heading: 'Susannah is a highly specialist clinician',
+    quote:
+      'Her work is driven by evidence based practice. She is a passionate and caring individual who places the patient at the centre of her work, striving to achieve the best outcome for them.',
+    attribution: 'Emma',
+    role: 'Physiotherapist',
+  },
+  {
+    heading: 'Susannah empowers clients to find their voice.',
+    quote:
+      'Susannah is a passionate advocate for clients with communication difficulties, empowering clients to find their voice by whatever means possible.',
+    attribution: 'Kavita',
+    role: 'Dietitian',
+  },
+];
+---
+
+<BaseLayout title="About - Susannah Stobart" path="/about/">
+  <TextImageSection
+    heading="Oxfordshire based Speech and Language Therapy"
+    headingLevel={1}
+    image={images.portrait.src}
+    imageAlt={images.portrait.alt}
+    imageSide="right"
+    imageWidth={396}
+    cols={[3, 2]}
+    background="subtle"
+  >
+    <Prose>
+      <p>
+        I am a Specialist <a href="/communication/">Speech and Language Therapist</a> based in
+        Oxfordshire. After studying at Oxford University I started a career working in the
+        pharmaceutical industry. However, in my late 20’s, my husband experienced a severe brain
+        injury causing communication difficulties. This led me to retrain as an SLT, obtaining a
+        <a href="https://www.ucl.ac.uk/pals/study/masters/msc-speech-and-language-sciences" target="_blank" rel="noopener">Master’s
+        degree in Speech and Language Therapy (SLT), from University College London</a> in 1997.
+      </p>
+      <p>
+        I have developed my skills and expertise over more than 18 years in a range of NHS
+        settings including:
+      </p>
+      <ul>
+        <li>Oxfordshire Stroke Rehabilitation Centre, Abingdon</li>
+        <li>Oxford Centre for Enablement</li>
+        <li>Battle Hospital, Reading</li>
+        <li>Rivermead Rehabilitation Centre, Oxford</li>
+      </ul>
+      <p>
+        Prior to moving to private practice in 2022, I was Clinical Lead for Speech and Language
+        Therapy at the
+        <a href="https://www.oxfordhealth.nhs.uk/stroke-rehabilitation-unit-osru/" target="_blank" rel="noopener">Oxfordshire
+        Stroke Rehabilitation Unit</a>.
+      </p>
+      <p>
+        Over the past 10 years I have developed an interest in
+        <a href="/solution-focused-practice/">Solution Focused Practice</a> which I use in
+        conjunction with evidence-based Speech and Language Therapy treatments and as a stand
+        alone therapy. This supports and reinforces the person-centred approach, in all aspects
+        of my work, and I tailor therapy to each individual’s needs.
+      </p>
+      <p>
+        I aim to maximise each client’s potential and minimise their frustration, as well as
+        limit difficulties experienced by those around them.
+      </p>
+      <p>
+        I strive to offer a warm, professional and individualised approach for communication or
+        swallowing difficulties. Not only do I work with clients but also their partners,
+        families and friends to help support and maximise an individual’s communication and
+        participation in a more holistic approach.
+      </p>
+    </Prose>
+  </TextImageSection>
+
+  <Section>
+    <LogoRow logos={[images.asltip, images.rcslt, images.hcpc]} />
+  </Section>
+
+  <Section paddingTop="none">
+    <SectionHeading size="4xl" color="brand" align="start" class="mb-[var(--space-title-gap)]">
+      Testimonials from Professional Colleagues
+    </SectionHeading>
+    <TestimonialGrid items={testimonials} variant="panel-split" />
+  </Section>
+</BaseLayout>

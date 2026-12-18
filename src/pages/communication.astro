@@ -1,0 +1,125 @@
+---
+/**
+ * Speech and Language Therapy. The second heading is an <h1> on the live site
+ * (CLAUDE.md D18).
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Section from '../components/layout/Section.astro';
+import Prose from '../components/content/Prose.astro';
+import SectionHeading from '../components/content/SectionHeading.astro';
+import TextImageSection from '../components/content/TextImageSection.astro';
+import TestimonialGrid from '../components/cards/TestimonialGrid.astro';
+
+import { images } from '../data/images';
+
+const testimonials = [
+  {
+    quote:
+      '“Thank you so much for all the support you’ve given my wife with her speech over the last seven months. It’s been fantastic – she’s been making amazing progress and your therapy sessions with her have been so important and helpful for this.”',
+    attribution: '– AC',
+  },
+  {
+    quote:
+      '“Oh she’s so good and I really like her. I am getting better because she keeps it slow, just right for me”',
+    attribution: '– NB',
+  },
+  {
+    quote:
+      'Susannah has been working with my husband and me for nearly a year now, following his stroke and resulting aphasia. She has quite frankly been a lifeline for us both. We were utterly devastated by the stroke as we were contemplating a very different retirement. Our daughter found Susannah and thank goodness she did. She is kind, patient, great fun and empathetic and has helped guide us as a couple to cope with the difficulties you both experience following a life changing event. Our sessions have changed as his ability to communicate has improved and we have come a long way. Each week we feel uplifted, recharged and motivated to work on something new. Her sessions are much more than speech therapy, she provides us with ways to get round difficulties and to remain positive. We cannot recommend her highly enough.',
+    attribution: '– RB',
+  },
+  {
+    quote:
+      '“I just wanted to let you know the past two weeks have been more positive with my speech and I am coming away from conversations feeling a lot more happy! Thank you for your time, it really has been a massive help.”',
+    attribution: '– BH',
+  },
+];
+---
+
+<BaseLayout title="SLT - Susannah Stobart" path="/communication/">
+  <TextImageSection
+    heading="Communication"
+    headingLevel={1}
+    image={images.tabletWork.src}
+    imageAlt={images.tabletWork.alt}
+    imageSide="right"
+    imageWidth={396}
+    cols={[3, 2]}
+    background="subtle"
+  >
+    <Prose>
+      <p>
+        Communication is at the heart of each human interaction and can be affected, in adults,
+        by conditions such as stroke, brain injury or a progressive neurological condition. In
+        addition, communication difficulties which occur during childhood, such as stammering,
+        may persist in adults.
+      </p>
+      <p>
+        Changes to the way a person speaks or understands language can limit a person’s ability
+        to have their say and be heard in conversations. The ramifications to the individual,
+        their family and social network can be significant.
+      </p>
+      <p>
+        I have experience of treating conditions that affect speech and language including:
+      </p>
+      <ul>
+        <li>Stroke rehabilitation including aphasia, dysarthria and apraxia of speech</li>
+        <li>Brain injury</li>
+        <li>Progressive neurological conditions, including Parkinson’s Disease and Parkinson’s Plus disorders using LSVT Loud®, as a certified Clinician</li>
+        <li>Adult stammering</li>
+        <li>Selective Mutism in older teenagers</li>
+      </ul>
+      <p>
+        Speech and Language Therapy helps improve communication and reduces the negative impact
+        of a communication difficulty. Crucially, it also helps to restore confidence.
+      </p>
+      <p>
+        Since much of our social interaction involves speaking and listening, my therapy
+        programme can involve working directly with the client and the people who are involved
+        in their life.
+      </p>
+      <p>
+        Therapy can be provided in your home, workplace or via video link.
+      </p>
+    </Prose>
+  </TextImageSection>
+
+  <Section background="subtle">
+    <SectionHeading
+      level={2}
+      size="3xl"
+      face="title"
+      weight="semibold"
+      tracked
+      color="brand"
+      align="start"
+      class="mb-[var(--space-title-gap)]"
+    >
+      Eating and Swallowing Difficulties
+    </SectionHeading>
+    <Prose>
+      <p>
+        Dysphagia, the medical term for eating and swallowing difficulties, can affect a
+        person’s mouth and/or throat, leading to changes in their ability to eat or drink
+        safely. In addition, it can diminish the pleasure of eating and affect the social aspect
+        of meals.
+      </p>
+      <p>
+        This can occur in a variety of conditions including stroke and progressive neurological
+        conditions.
+      </p>
+      <p>
+        I can provide dysphagia assessments with management options including swallowing
+        strategies, exercises and diet modifications as appropriate.
+      </p>
+      <p>
+        It is important that if you notice any changes to your ability to eat or drink you
+        contact your GP.
+      </p>
+    </Prose>
+  </Section>
+
+  <Section>
+    <TestimonialGrid items={testimonials} variant="panel-inline" />
+  </Section>
+</BaseLayout>

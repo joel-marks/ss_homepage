@@ -1,0 +1,144 @@
+---
+/**
+ * Solution Focused Practice. "Why Choose…" is an <h1> on the live site (CLAUDE.md
+ * D18), and "Find out more" goes to the page that replaced a dead link (D29).
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Section from '../components/layout/Section.astro';
+import Row from '../components/layout/Row.astro';
+import Panel from '../components/layout/Panel.astro';
+import OffsetPanel from '../components/layout/OffsetPanel.astro';
+import Prose from '../components/content/Prose.astro';
+import SectionHeading from '../components/content/SectionHeading.astro';
+import TextImageSection from '../components/content/TextImageSection.astro';
+import FeatureItem from '../components/content/FeatureItem.astro';
+import Button from '../components/content/Button.astro';
+import TestimonialCard from '../components/cards/TestimonialCard.astro';
+
+import { images } from '../data/images';
+import { TRAINING_URL } from '../data/site';
+
+const testimonial = {
+  quote:
+    'Susannah is very professional and has an easy and straightforward manner. She has a questioning style which forces me to think about the response. I found it easier for me to get to the root of things that way. Susannah always produces a small report after each session which I value to keep me on track. I would recommend Susannah.',
+  attribution: '– Mr. H., Wallingford',
+};
+---
+
+<BaseLayout title="SFBT - Susannah Stobart" path="/solution-focused-practice/">
+  <TextImageSection
+    heading="Solution Focused Practice"
+    headingLevel={1}
+    image={images.tabletWork.src}
+    imageAlt={images.tabletWork.alt}
+    imageSide="right"
+    imageWidth={396}
+    imageInset
+    cols={[3, 2]}
+    background="subtle"
+  >
+    <Prose>
+      <p>
+        Solution Focused or Solution Focused Brief Therapy (SFBT) is an empowering, encouraging
+        and effective talking therapy. Susannah offers Solution Focused sessions through her
+        sister website at
+        <a href="https://refindyourway.co.uk" target="_blank" rel="noopener">Re-find Your
+        Way</a>.
+      </p>
+      <p>
+        Solution Focused practice first developed as a counselling approach within
+        family-therapy. However, it is now a therapy of choice within many areas including but
+        not limited to:
+      </p>
+      <ul>
+        <li>mental health support work</li>
+        <li>health and social care settings</li>
+        <li>trauma recovery</li>
+        <li>relationship and bereavement counselling</li>
+        <li>school and higher education settings for student support</li>
+        <li>employee assistance programmes</li>
+      </ul>
+      <p>
+        Its application has also extended beyond therapy into organisational development, career
+        and sports coaching.
+      </p>
+    </Prose>
+  </TextImageSection>
+
+  <Section background="feature" paddingBottom="none">
+    <p class="mt-0 mb-3 text-sm tracking-title text-on-accent uppercase">
+      Empowering Change Through Solution Focused Conversations
+    </p>
+    <SectionHeading size="display" align="start" color="on-accent" class="mb-[var(--space-module)]">
+      Why Choose Solutions Focused Practice?
+    </SectionHeading>
+    <Prose size="body" color="on-accent" class="mb-[var(--space-section)]">
+      <p>
+        Solution focused practice is respectful and believes that you, the client, are the
+        expert in your own life. If you are considering engaging a therapist or coach, you will
+        have something in your life you wish to overcome, improve or ‘talk through’. Through
+        careful listening and questioning, I will help you to develop a clear vision of how you
+        would prefer your life to be.
+      </p>
+      <p>
+        The approach encourages you to notice what is working, rather than focusing on the
+        problem or difficulties. Through our conversation I will support you to identify and
+        build on your strengths and resources to move towards your hoped-for outcome.
+      </p>
+    </Prose>
+
+    <OffsetPanel>
+      <Row cols={[1, 1]}>
+        <div class="flex flex-col gap-[var(--space-module)]">
+          <FeatureItem title="How Many Sessions?">
+            <Prose size="sm">
+              <p>
+                I support you to achieve your hoped-for-change, as efficiently and effectively
+                as possible. You may only need one session or wish to continue for 10 or more.
+                There is no prescribed therapeutic ‘dose.’
+              </p>
+            </Prose>
+          </FeatureItem>
+          <FeatureItem title="Delivery">
+            <Prose size="sm">
+              <p>
+                SF sessions can be carried out face-to-face, in your own home, by phone, or via
+                zoom. These can be 1:1 or groupwork.
+              </p>
+            </Prose>
+          </FeatureItem>
+        </div>
+        <FeatureItem title="Experience">
+          <Prose size="sm">
+            <p>
+              I am an accredited practitioner with the UK Association of Solution Focused
+              Practitioners (UKASFP) and the International Alliance of Solution Focused Training
+              Institutes (IASTI). I undertake regular training and supervision in the use of
+              Solution Focused practice and currently use this approach for counselling,
+              coaching and in my work as a <a href="/">Speech and Language Therapist</a>.
+            </p>
+            <p>
+              I work for Green Tree Therapy as a freelance Solution Focused Practitioner.
+            </p>
+          </Prose>
+        </FeatureItem>
+      </Row>
+    </OffsetPanel>
+  </Section>
+
+  <Section>
+    <TestimonialCard {...testimonial} variant="panel-inline" />
+  </Section>
+
+  <Section background="subtle">
+    <Panel>
+      <SectionHeading size="4xl" color="alt" align="start" class="mb-4">
+        Solution-Focused Brief Therapy Training
+      </SectionHeading>
+      <Prose>
+        <p>Susannah offers regular two day online introductory course and one day refresher courses.</p>
+      </Prose>
+      <Button href={TRAINING_URL} align="start" class="mt-[var(--space-card-pad-sm)]">Find out more</Button>
+    </Panel>
+  </Section>
+</BaseLayout>
