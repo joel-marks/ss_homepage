@@ -112,6 +112,14 @@ A hidden "Success!" message that belonged to it has gone too.
 
 **Approved / Revert:** ______________________
 
+### 11a. Blog headings use the rounded font
+
+**What changed:** Blog post titles, headings inside posts, the post titles on the Blog page, the "blog" category page and in "Related Posts", and the "Related Posts" heading are now in the soft, rounded font (Quicksand) that the page titles use.
+
+**Why:** The current site sets them in a different, plainer font (Questrial), so they looked out of step with the rest of the headings. Sizes and colours are the same.
+
+**Approved / Revert:** ______________________
+
 ## Getting around
 
 ### 12. The menu stays on screen

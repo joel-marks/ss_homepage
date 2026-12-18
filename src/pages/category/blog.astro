@@ -16,7 +16,7 @@ const posts = (await getPosts()).map((post) => toTeaser(post, { category: true }
 
 <BaseLayout title="blog Archives - Susannah Stobart" path={CATEGORY_PATH}>
   <Section width="prose">
-    <SectionHeading level={1} size="display" align="start" class="mb-[var(--space-title-gap)]">
+    <SectionHeading level={1} size="display" face="title" align="start" class="mb-[var(--space-title-gap)]">
       blog
     </SectionHeading>
     <PostTeaserList posts={posts} moreLabel={READ_MORE} columns={3} gap="module" />

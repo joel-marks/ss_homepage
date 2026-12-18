@@ -70,6 +70,7 @@ Decided by Joel on 2026-12-18 in the build brief, which numbered them D1 to D8. 
 - **D30. Newsletter band** [brief D6] *(visible text removed, approved)*. Left off /category/blog/, because it is wired to a Divi demo Mailchimp account. The removed text is recorded in docs/client-signoff.md.
 - **D31. Sticky header** [brief D7]. Only the nav band stays on screen. The top bar and logo slide away together on scroll down and return on scroll up or near the top.
 - **D32. Form key and fields** [brief D8]. The key is the one in docs/form-snippet.html (ending 1ca9). The form sends `name`, `email` and `message`.
+- **D33. Blog headings in the rounded title face** *(deliberate difference from the live site, requested by Joel 2026-12-18; scoped exception to rule 4)*. The live site sets blog headings (post titles, headings inside posts, post titles in the index, archive and related lists, "Related Posts") in Questrial. Quicksand, `--font-title`, is used for them instead, so they match the page titles. No new font and no new weight: 500, the same as the other `face="title"` headings. Sizes, colours and spacing are unchanged. Listed in docs/client-signoff.md.
 
 Not inherited, because they are specific to refindyourway: its colours and gradients, the Training page treatments (D5, D18, D19, D27, D28), the terms PDF (D23), the homepage leaf row (D16), the book-cover shadow (D20) and its anchor names.
 

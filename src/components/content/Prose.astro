@@ -7,11 +7,13 @@
 interface Props {
   size?: 'lead' | 'body' | 'sm';
   align?: 'start' | 'center';
+  /** Face for h2 to h4 inside the copy. Blog posts use the rounded title face. */
+  headingFace?: 'heading' | 'title';
   color?: 'fg' | 'on-accent';
   class?: string;
 }
 
-const { size = 'lead', align = 'start', color = 'fg', class: className } = Astro.props;
+const { size = 'lead', align = 'start', headingFace = 'heading', color = 'fg', class: className } = Astro.props;
 
 const sizes = {
   lead: 'text-lead',
@@ -30,6 +32,7 @@ const colors = {
     'prose-block',
     sizes[size],
     colors[color],
+    headingFace === 'title' && 'prose-title-headings',
     align === 'center' ? 'text-center' : 'text-start',
     className,
   ]}
@@ -76,6 +79,13 @@ const colors = {
   .prose-block :global(h3),
   .prose-block :global(h4) {
     margin-block: 1em 0.4em;
+  }
+
+  .prose-title-headings :global(h2),
+  .prose-title-headings :global(h3),
+  .prose-title-headings :global(h4) {
+    font-family: var(--font-title);
+    font-weight: var(--font-weight-medium);
   }
 
   .prose-block :global(h4) {
