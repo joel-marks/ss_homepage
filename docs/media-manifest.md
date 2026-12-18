@@ -21,16 +21,23 @@ Written 2026-12-18. Images were found by scanning `<img>` src/srcset/data-src, `
 | `logos-hcpc.png` | .../2025/06/logos-hcpc.png | 700 × 500 | About | Professional-body logo row. Live `alt=""`. |
 | `logos-r-coll.png` | .../2025/06/logos-r-coll.png | 700 × 500 | About | Professional-body logo row. Live `alt=""`. |
 | `susannah-tablet-work.webp` | .../2025/06/susannah-tablet-work.webp | 1536 × 2049 | Communication, Solution Focused Practice | Same photo on both pages, in the hero section. Live `alt=""`. |
-| `susannah-folder-work.webp` | .../2025/06/susannah-folder-work.webp | 1536 × 1955 | **Unused** | In the media library, on no captured page. Kept in case planning wants it. |
-| `iasti-1-150x150-1.png` | .../2025/06/iasti-1-150x150-1.png | 150 × 150 | **Unused** | In the media library (the 150 × 150 in the name is part of the original upload's own filename), on no captured page. |
 
 None of these is identical to a file in ss_refindyourway (checked by MD5 against all 15 files in its `src/assets/images/`). The logo and photos are different artwork.
+
+## Deleted: in the media library but unused
+
+Both were on no captured page. Joel decided on 2026-12-18 not to use them, and they were deleted from `src/assets/images/` (CLAUDE.md D21). They remain in git history (commit 732a8f2) and, until WordPress is switched off, at their original URLs.
+
+| Filename | Original URL | Size |
+|---|---|---|
+| `susannah-folder-work.webp` | https://susannahstobart.co.uk/wp-content/uploads/2025/06/susannah-folder-work.webp | 1536 × 1955 |
+| `iasti-1-150x150-1.png` | https://susannahstobart.co.uk/wp-content/uploads/2025/06/iasti-1-150x150-1.png | 150 × 150 |
 
 ## Not an uploaded file, not retrieved
 
 - **Gravatar** (`secure.gravatar.com/avatar/b31e...?s=500&d=mm&r=g`): `og:image` and the avatar on the author archive. A third-party default ("mystery man") avatar, not site content. Not needed.
-- **Favicon**: the live site has none. `/favicon.ico` returns 200 with an empty body, and no `<link rel="icon">` is in the page head. Per the inherited favicon default, derive one from `susannah-logo.png` at build time and log it.
-- `blob:` image on one page is a runtime artefact of the page, not a file.
+- **Favicon**: the live site has none. `/favicon.ico` returns 200 with an empty body, and no `<link rel="icon">` is in the page head. Per CLAUDE.md D6, derive one from `susannah-logo.png` at build time and log it.
+- **`blob:` image** on /2025/06/26/whats-in-a-word/. Corrected 2026-12-18: this is not a runtime artefact but a broken content image. The post has a 15 × 15 `<img>` with `alt="Wave Gesture outline"` whose `src` is a `blob:` URL pasted in from the editor, so it has never loaded for a visitor and there is no file to retrieve. Logged in ISSUES.md #23.
 
 ## Not retrievable
 

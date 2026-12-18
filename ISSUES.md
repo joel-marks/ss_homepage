@@ -9,7 +9,7 @@ Logged 2026-12-18 during discovery and capture. Per CLAUDE.md rule 2, none of th
 3. **Inconsistent service names.** The nav says "Speech and Language Therapy"; the footer link says "Speech & Language Therapy". The page the nav item opens (/communication/) is titled "SLT" in the browser tab, and /solution-focused-practice/ is titled "SFBT". The homepage and nav also use "Solution Focused Practice" while the "Why Choose Solutions Focused Practice?" heading on that page says "Solutions". Visible text stays verbatim; metadata needs one canonical set of names, to confirm in planning.
 4. **Unbalanced quote marks** in a homepage testimonial: the HW testimonial's body opens without a quotation mark ("Susannah Stobart came to us after ... what had happened to him and even made him laugh.”").
 5. **Straight versus curly apostrophes in titles.** The post "What's in a Word" has a straight apostrophe in its browser title; the other posts use curly ones.
-6. **Footer copyright reads "© 2025"**, so it is already a year old. Only the year may change (rule 1). The line also ends "| carbon neutral hosting" (see the inherited-defaults note on footer wording).
+6. **Footer copyright reads "© 2025"**, so it is already a year old. Only the year may change (rule 1). The line also ends "| carbon neutral hosting" (dropped in the rebuild: CLAUDE.md D15).
 
 ## Broken links and non-functional elements
 
@@ -25,7 +25,7 @@ Logged 2026-12-18 during discovery and capture. Per CLAUDE.md rule 2, none of th
 13. **No alt text anywhere.** Every `<img>` on the live site has `alt=""`, including the logo and photos that carry meaning.
 14. **Three blog images are missing** from the server. See MISSING-MEDIA.md.
 15. **No favicon.** `/favicon.ico` returns 200 with an empty body and no icon link is in the head.
-16. **Two unused uploads** in the media library: `susannah-folder-work.webp` and `iasti-1-150x150-1.png`.
+16. **Two unused uploads** in the media library: `susannah-folder-work.webp` and `iasti-1-150x150-1.png`. Not used in the rebuild; deleted from this repo (CLAUDE.md D21).
 
 ## Structure and metadata
 
@@ -35,3 +35,15 @@ Logged 2026-12-18 during discovery and capture. Per CLAUDE.md rule 2, none of th
 20. **Duplicated top bar and menu** in the DOM (desktop and mobile copies) means every contact string and nav item appears twice in the text; verify-text will need a `fewer` allowance for them.
 21. **Contact details**: the top-bar email and phone are proper `mailto:` and `tel:` links (unlike the other site), and the location links to a Google Maps short link. The contact page repeats them in a block, and the footer has no contact details.
 22. **robots.txt** asks crawlers for a 60-second crawl delay (`crawl-delay: 60`) while allowing everything.
+
+## Found during planning, 2026-12-18
+
+23. **A broken inline image in "What’s in a Word".** After "wave was a hand gesture" there is a 15 × 15 image whose `src` is a `blob:` URL left over from the editor, so it has never loaded. It is also the one image on the site with alt text ("Wave Gesture outline"), which corrects #13.
+24. **Dead link to the sister site.** https://refindyourway.co.uk/solution-focused-brief-therapy-training/ returns 404 (checked 2026-12-18); the live page there is now https://refindyourway.co.uk/training/. It is the target of the footer's "Upcoming workshops" on every page and of "Find out more" on /solution-focused-practice/, and it is printed as plain text in the post "Don’t Worry, Be Happy".
+25. **The newsletter signup on /category/blog/ belongs to nobody here.** Its markup names the Mailchimp account `elegantthemestest`, the Divi demo account, and "Subscribe" is an `<a href="#">`. Addresses entered there do not reach Susannah.
+26. **The previous/next link to "What's in a Word" uses a straight apostrophe** (on "Don’t Worry, Be Happy"), while the post's heading and cards use a curly one. Same cause as #5. Kept verbatim.
+27. **Low contrast.** White text on the brand surfaces fails WCAG AA for small text: buttons and blue bands 3.61:1, purple top bar and testimonial band 3.73:1, grey feature band 4.08:1, footer 2.68:1, copyright line 2.81:1. Blue and purple small text on white fails by the same ratios. See docs/design-tokens.md §2.
+28. **Contact details are hard to reach on a phone.** Below 981px the top bar shows only a second hamburger, blue on purple (1.04:1), with the email, phone and location behind it.
+29. **Sideways scrolling on phones** on /category/blog/ in our capture: the page measures 839px wide in a 390px window.
+30. **Testimonial attributions are styled inconsistently** on /communication/: "– AC" and "– RB" are bold body text, "– NB" is bold in the heading font and "– BH" is a regular-weight `<h4>`.
+31. **One internal link goes somewhere unexpected.** "Speech and Language Therapist" on /solution-focused-practice/ links to `https://www.susannahstobart.co.uk/` (the homepage, with `www`), while the same words on /about/ link to /communication/.

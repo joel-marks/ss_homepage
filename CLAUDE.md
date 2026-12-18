@@ -15,7 +15,7 @@
 - No JS framework. Any interactivity is a small vanilla custom element.
 - npm. No new runtime dependencies without asking. Dev-only tooling for capture and verification (Playwright, an HTML parser) is allowed.
 - Hosting: GitHub Pages via GitHub Actions (the official Astro deploy workflow, `withastro/action`, as in the reference's `.github/workflows/deploy.yml`), custom domain susannahstobart.co.uk (this site's own domain, `public/CNAME`), no base path. Do not change repo Pages settings or DNS; Joel does that.
-- Forms: the live site has **no form**. A new OpenSendForm contact form will be added to the contact/pricing page. `osf.js` handles submission and Cloudflare Turnstile, so the site needs only the form snippet (follow the reference's D29 and its `ContactForm.astro` / `osf.css`). The snippet Joel supplied is saved in `docs/form-snippet.html` (public form key, fields `email`, `message`, honeypot `_osf_hp`, osf.js v0.2.1 deferred). No secret belongs in this repo. Field labels and button text for the new form (currently "Your email", "Message", "Send") are **new visible text and need Joel's approval** before they ship.
+- Forms: the live site has **no form**. A new OpenSendForm contact form will be added to the contact/pricing page. `osf.js` handles submission and Cloudflare Turnstile, so the site needs only the form snippet (follow the reference's D29 and its `ContactForm.astro` / `osf.css`). The snippet Joel supplied is saved in `docs/form-snippet.html` (public form key, fields `email`, `message`, honeypot `_osf_hp`, osf.js v0.2.1 deferred). No secret belongs in this repo. The labels and button text in that snippet are not used; the approved wording is in D19.
 
 ## Rules
 1. Text must be identical to the live site: wording, punctuation, capitalisation, curly quotes, dashes, line breaks. Extract it verbatim from the rendered HTML. Never correct or paraphrase. The only permitted change is updating the footer copyright year to the current year.
@@ -26,38 +26,45 @@
 
 ## Decisions
 
-None recorded yet. Decisions for this site are made in planning and recorded here, numbered afresh (this site's own D1, D2, ...). The reference's decisions are not binding until confirmed below.
+Decided by Joel and recorded 2026-12-18 in planning. The numbering is this site's own; the matching reference decision is in square brackets. Where a decision is a scoped exception to a rule above, it says so. Questions still open are in docs/plan.md §6; record the answers here before building.
 
-### Inherited defaults (confirm in planning)
+### Adopted from ss_refindyourway
 
-General policies from ss_refindyourway's CLAUDE.md, proposed as this site's defaults. Each needs Joel's confirmation, or an amendment, when planning starts. Where one is a scoped exception to a rule above, it says so. Reference IDs are in brackets.
+- **D1. Type scale** [D1]. One consistent fluid scale using `clamp()`, derived from the live desktop sizes. Nothing overflows at 390px. No heading smaller than body text. Replaces Divi's inconsistent mobile overrides.
+- **D2. Clean Markdown** [D3] *(scoped exception to rule 1)*. Content is clean Markdown, not raw HTML. Every word, punctuation mark and quote stays identical. Blank paragraphs and Gutenberg/Divi migration debris are dropped.
+- **D3. Alt text** [D4] *(scoped exception to rule 1)*. Write alt text for every meaningful image; decorative images get empty alt. All proposed alt text goes in `docs/alt-text-review.md` (file, page, proposed alt) for client sign-off.
+- **D4. Small-text contrast** [D6]. Small text must pass WCAG AA (4.5:1). Where a brand colour fails, keep the original for surfaces, borders and large headings, and use a darker same-hue token for small text. Called out in the build report and ISSUES.md because the client may want it reverted. On this site much of the small text is white on a brand colour, so some surfaces would need to darken: docs/plan.md Q3, not yet approved.
+- **D5. Site name in metadata** [D10]. Visible text stays verbatim, including inconsistent names. Metadata (title suffix, `og:site_name`, schema) uses "Susannah Stobart".
+- **D6. Favicon** [D11]. The live site has none. Derive one from the logo's speech bubbles, with apple-touch-icon and manifest sizes, and log it in ISSUES.md for client review.
+- **D7. Sticky nav with revealing contact bar** [D12]. Primary nav sticky; the top bar hides by transform on scroll down and returns on scroll up, near the top, or on focus. No layout shift; stays in the tab order; instant under `prefers-reduced-motion`. Whether the logo band hides with the top bar is open: docs/plan.md Q7.
+- **D8. Active nav item** [D14, D24]. Current page's nav item underlined from tokens (`--size-nav-underline` at 2px, `--space-nav-underline-offset`, the active nav colour) with `aria-current="page"`.
+- **D9. Nav shadow** [D13]. `--shadow-nav` at rest, `--shadow-nav-scrolled` once scrolled.
+- **D10. Anchor offsets** [D15]. Every anchor target gets `scroll-margin-top: var(--anchor-offset)` = `calc(var(--nav-h) + 10vh)`, with `--nav-h` measured at runtime. The only live anchor is `#Testimonials` on the homepage; keep it.
+- **D11. Section spacing** [D26]. The opening section of a page uses the standard section padding; no hero-only spacing token.
+- **D12. Card padding** [reference client-signoff #6]. Outlined cards have real padding inside the border rather than text touching it.
+- **D13. Back to top** [D22]. Pill button, fixed bottom-right, appears after about one viewport of scroll. Vanilla custom element; the arrow is the text glyph `↑` in an `aria-hidden` span with the name on `aria-label`; smooth scroll, instant under reduced motion; focus moves to the logo link; hidden from the tab order while away; the footer reserves its height on small screens.
+- **D14. Copyright year** [rule 1]. Derived at build time, so it is always the current year.
 
-- **Type scale** [D1]. One consistent fluid scale using `clamp()`, derived from the live desktop sizes. Nothing overflows at 390px. No heading smaller than body text. Replaces Divi's inconsistent mobile overrides.
-- **Clean Markdown** [D3] *(scoped exception to rule 1)*. Content is clean Markdown, not raw HTML. Every word, punctuation mark and quote stays identical. Blank paragraphs and Gutenberg/Divi migration debris are dropped.
-- **Alt text** [D4] *(scoped exception to rule 1)*. Write alt text for every meaningful image; decorative images get empty alt. All proposed alt text goes in `docs/alt-text-review.md` (file, page, proposed alt) for client sign-off.
-- **Small-text contrast** [D6]. Small text must pass WCAG AA (4.5:1). Where a brand colour fails on white, keep it for surfaces and use a darker same-hue `--color-muted-text` token for small text. The change is called out in the build report and ISSUES.md because the client may want it reverted.
-- **Site name in metadata** [D10]. Visible text stays verbatim, including inconsistent spellings of names. Metadata (title suffix, `og:site_name`, schema) uses one canonical spelling. The inconsistency is logged in ISSUES.md.
-- **Favicon** [D11]. If the live site has a favicon, use it. Otherwise derive one from the logo, with apple-touch-icon and manifest sizes, and log it in ISSUES.md for client review.
-- **Sticky nav with revealing contact bar** [D12], if the site has a top bar. Primary nav sticky; the top bar hides by transform on scroll down and returns on scroll up, near the top, or on focus. No layout shift; stays in the tab order; instant under `prefers-reduced-motion`.
-- **Nav shadow** [D13]. `--shadow-nav` at rest, `--shadow-nav-scrolled` once scrolled.
-- **Active nav item** [D14]. Current page's nav item underlined from tokens (`--size-nav-underline`, `--space-nav-underline-offset`, accent) with `aria-current="page"`.
-- **Nav underline thickness** [D24]. 2px.
-- **Scroll-spy** [D25, D30]. Where a page has in-page anchors in the nav, a vanilla custom element moves the active underline with scroll position (passive scroll listener coalesced into `requestAnimationFrame`), using `aria-current="location"` for in-page items and a cross-fade via chrome tokens.
-- **Anchor offsets** [D15]. Every anchor target gets `scroll-margin-top: var(--anchor-offset)` = `calc(var(--nav-h) + 10vh)`, with `--nav-h` measured at runtime. Anchors that land in the wrong place on the live site are fixed, and the fix is logged.
-- **Section/hero spacing** [D26]. A hero's bottom padding is the standard section token; no hero-only spacing token.
-- **Card padding** [reference client-signoff #6]. Outlined cards (blog teasers and similar) have real padding inside the border rather than text touching it.
-- **Back to top** [D22]. Pill button, fixed bottom-right, appears after about one viewport of scroll. Vanilla custom element; the arrow is the text glyph `↑` in an `aria-hidden` span with the name on `aria-label`; smooth scroll, instant under reduced motion; focus moves to the logo link; hidden from the tab order while away; the footer reserves its height on small screens.
-- **Copyright year** [rule 1]. The footer year is derived at build time. Any other footer wording change (e.g. D21's dropped "carbon neutral hosting") needs fresh approval for this site.
-- **Form handling** [D9, D29]. reCAPTCHA stays omitted; OpenSendForm with `osf.js` (deferred, only on the page that has the form) handles submission and Turnstile; its status messages come from the service; styling from tokens in `src/styles/osf.css`.
-- **Verification**. `npm run build` followed by `npm run verify-text` after every build; the script's EXPECTED list names every deliberate text difference and nothing else.
+### Specific to this site
 
-Not inherited, because they are specific to refindyourway: its colours and gradients, the Training page and its D5/D18/D19/D27/D28 treatments, the terms PDF (D23), the homepage leaf row (D16), the book-cover shadow (D20), the category archive (D2), and its anchor names (`#About`, `#Testimonials`, `#WhatIs`, `#Contact`).
+- **D15. Footer wording** *(visible text change, approved)* [D21]. Drop the trailing "| carbon neutral hosting" and its separator. The rest of the line is verbatim.
+- **D16. Category archive** [D2]. Rebuild `/category/blog/` at its existing URL, styled as the blog index.
+- **D17. Author archive.** Do not rebuild `/author/admin/` as a page. Generate a minimal redirect page at that slug: meta refresh to `/blog/`, canonical link to `/blog/`, and noindex.
+- **D18. One `<h1>` per page.** Demote the extra `<h1>`s to `<h2>`, styled to look as they do now. Structural only; no text changes. On `/blog/`, which has none, the existing "Blog" heading becomes the `<h1>`.
+- **D19. Contact form** *(new visible text, approved)* [D9, D29]. Added to `/contact/`, with the mechanics from `docs/form-snippet.html`. Labels and button match refindyourway: "Name", "Email Address", "Message", "Submit". No reCAPTCHA. `osf.js` (deferred, only on this page) handles submission and Turnstile, and its status messages come from the service. Styling from tokens in `src/styles/osf.css`. Joel supplies the OpenSendForm key before the build. The heading above the form and its placement are open: docs/plan.md Q1 and Q2.
+- **D20. Typos and inconsistent names** stay verbatim and are logged in ISSUES.md (rules 1 and 2).
+- **D21. Unused images.** `susannah-folder-work.webp` and `iasti-1-150x150-1.png` are not used and have been deleted from `src/assets/images/` (noted in docs/media-manifest.md).
+- **D22. Footer links.** The footer lists that Divi made clickable with JavaScript become real `<a>` elements with verbatim text.
+- **D23. No scroll-spy** [D25, D30]. No nav item on this site links to an on-page anchor, so `NavScrollSpy` is not copied.
+- **D24. Verification.** `npm run build` followed by `npm run verify-text` after every build; the script's EXPECTED list names every deliberate text difference and nothing else.
+
+Not inherited, because they are specific to refindyourway: its colours and gradients, the Training page treatments (D5, D18, D19, D27, D28), the terms PDF (D23), the homepage leaf row (D16), the book-cover shadow (D20) and its anchor names.
 
 ## Key files
 - docs/inventory.md: every page URL and how it was found
 - docs/media-manifest.md: every image and where it is used
 - MISSING-MEDIA.md: images that could not be retrieved
-- docs/design-tokens.md and docs/plan.md: written in the planning phase
+- docs/design-tokens.md and docs/plan.md: token values, component plan, URL map and open questions
 - docs/alt-text-review.md and docs/client-signoff.md: written during the build, for the client
 - reference/: captured HTML, CSS and screenshots of the live site
 - ISSUES.md: problems found in the source content
