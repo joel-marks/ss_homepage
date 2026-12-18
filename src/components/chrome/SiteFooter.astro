@@ -1,0 +1,62 @@
+---
+/**
+ * Two bands: a bordered note beside stacked link lists, then a centred
+ * copyright line. The copyright line is the one piece of content the floating
+ * back-to-top button can reach, so below 981px the bottom band reserves the
+ * button's height (CLAUDE.md D13).
+ *
+ * Every list item is a real link (CLAUDE.md D22).
+ */
+import Container from '../layout/Container.astro';
+import Row from '../layout/Row.astro';
+
+export interface FooterList {
+  heading: string;
+  items: { text: string; href: string }[];
+}
+
+interface Props {
+  note: string;
+  lists: FooterList[];
+  copyright: string;
+}
+
+const { note, lists, copyright } = Astro.props;
+---
+
+<footer class="w-full">
+  <div class="bg-footer py-[var(--space-section-sm)]">
+    <Container width="wide">
+      <Row cols={[3, 2]}>
+        <p class="m-0 rounded border border-on-accent bg-footer-panel p-[var(--space-card-pad-sm)] text-body text-on-accent">
+          {note}
+        </p>
+
+        <div class="flex flex-col gap-[var(--space-card-pad-sm)]">
+          {
+            lists.map((list) => (
+              <div>
+                <h2 class="m-0 mb-2 text-base-lg text-on-accent">{list.heading}</h2>
+                <ul class="m-0 list-none p-0 text-body">
+                  {list.items.map((item) => (
+                    <li>
+                      <a href={item.href} class="text-on-accent no-underline hover:underline">
+                        {item.text}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))
+          }
+        </div>
+      </Row>
+    </Container>
+  </div>
+
+  <div class="bg-footer-strong pt-2 pb-[calc(var(--space-float)*2+var(--size-float))] lg:pb-2">
+    <Container width="default">
+      <p class="m-0 text-center text-sm text-on-footer-muted">{copyright}</p>
+    </Container>
+  </div>
+</footer>

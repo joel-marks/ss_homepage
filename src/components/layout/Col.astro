@@ -1,0 +1,32 @@
+---
+/**
+ * One cell of a `Row`.
+ *
+ * `mobileOrder` lets a page put the image column first in the DOM — so it sits
+ * on the left on desktop — while the stacked layout still runs text first,
+ * which is how the live site orders things below 981px. The order applies
+ * *only* below the breakpoint; above it the DOM order wins.
+ */
+interface Props {
+  /** Stacking order below 981px. Lower comes first. */
+  mobileOrder?: number;
+  class?: string;
+}
+
+const { mobileOrder, class: className } = Astro.props;
+---
+
+<div
+  class:list={['min-w-0', className]}
+  style={mobileOrder !== undefined ? `--mobile-order: ${mobileOrder}` : undefined}
+>
+  <slot />
+</div>
+
+<style>
+  @media (max-width: 980px) {
+    div {
+      order: var(--mobile-order, 0);
+    }
+  }
+</style>

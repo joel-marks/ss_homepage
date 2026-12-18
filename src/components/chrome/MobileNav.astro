@@ -1,0 +1,161 @@
+---
+/**
+ * The site's only interactive element: a vanilla custom element wrapping a
+ * toggle button and the nav panel. No framework, per CLAUDE.md.
+ *
+ * The hamburger is three CSS bars, not a drawn SVG and not an icon library.
+ *
+ * The panel also lists the contact details, because the top bar that holds them
+ * on desktop is not shown below 981px (docs/plan.md §2).
+ *
+ * Escape-to-close and focus return are added here; the live site has neither,
+ * but that is behaviour, not content.
+ */
+import PrimaryNav, { type NavItem } from './PrimaryNav.astro';
+
+interface Props {
+  items: NavItem[];
+  contacts: { label: string; href?: string }[];
+  currentPath: string;
+  label: string;
+}
+
+const { items, contacts, currentPath, label } = Astro.props;
+---
+
+<site-nav>
+  <button
+    type="button"
+    class="nav-toggle"
+    aria-expanded="false"
+    aria-controls="mobile-nav-panel"
+    aria-label={label}
+  >
+    <span class="bars" aria-hidden="true"></span>
+  </button>
+
+  <div id="mobile-nav-panel" class="nav-panel" hidden>
+    <PrimaryNav items={items} currentPath={currentPath} layout="panel" />
+
+    <ul class="mt-4 mb-0 flex list-none flex-col gap-y-1 border-t-2 border-border p-0 pt-4">
+      {
+        contacts.map((item) => (
+          <li>
+            {item.href ? (
+              <a href={item.href} class="block py-1 text-body text-link no-underline hover:underline">
+                {item.label}
+              </a>
+            ) : (
+              <span class="block py-1 text-body">{item.label}</span>
+            )}
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</site-nav>
+
+<style>
+  site-nav {
+    display: block;
+  }
+
+  /* The desktop nav takes over at the primary breakpoint. */
+  @media (min-width: 981px) {
+    site-nav {
+      display: none;
+    }
+  }
+
+  .nav-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    background: none;
+    border: 0;
+    cursor: pointer;
+    color: var(--color-fg-mobile-nav);
+  }
+
+  .bars,
+  .bars::before,
+  .bars::after {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background-color: currentColor;
+    transition: transform 150ms ease;
+  }
+
+  .bars::before,
+  .bars::after {
+    content: '';
+    position: relative;
+  }
+
+  .bars::before {
+    top: -7px;
+  }
+
+  .bars::after {
+    top: 5px;
+  }
+
+  [aria-expanded='true'] .bars {
+    background-color: transparent;
+  }
+
+  [aria-expanded='true'] .bars::before {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  [aria-expanded='true'] .bars::after {
+    transform: translateY(-5px) rotate(-45deg);
+  }
+
+  .nav-panel {
+    position: absolute;
+    inset-inline: 0;
+    top: 100%;
+    z-index: 20;
+    padding: var(--space-card-pad-sm) var(--space-page-x);
+    background-color: var(--color-header-mobile);
+    box-shadow: var(--shadow-nav-scrolled);
+    /* On a short screen the panel scrolls rather than running off the bottom. */
+    max-height: calc(100dvh - var(--nav-h));
+    overflow-y: auto;
+  }
+</style>
+
+<script>
+  class SiteNav extends HTMLElement {
+    connectedCallback() {
+      const button = this.querySelector('button');
+      const panel = this.querySelector<HTMLElement>('.nav-panel');
+      if (!button || !panel) return;
+
+      const setOpen = (open: boolean) => {
+        button.setAttribute('aria-expanded', String(open));
+        panel.hidden = !open;
+      };
+
+      button.addEventListener('click', () => {
+        setOpen(button.getAttribute('aria-expanded') !== 'true');
+      });
+
+      this.addEventListener('keydown', (event) => {
+        if (event.key !== 'Escape') return;
+        if (button.getAttribute('aria-expanded') !== 'true') return;
+        setOpen(false);
+        button.focus();
+      });
+    }
+  }
+
+  if (!customElements.get('site-nav')) {
+    customElements.define('site-nav', SiteNav);
+  }
+</script>

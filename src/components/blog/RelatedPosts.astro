@@ -1,0 +1,27 @@
+---
+/** "Related Posts": the blog module in its card (grid) flavour. */
+import SectionHeading from '../content/SectionHeading.astro';
+import PostTeaserList, { type TeaserPost } from '../cards/PostTeaserList.astro';
+
+interface Props {
+  heading: string;
+  posts: TeaserPost[];
+  moreLabel: string;
+}
+
+const { heading, posts, moreLabel } = Astro.props;
+---
+
+<SectionHeading level={2} size="4xl" align="center" class="mb-[var(--space-row-y)]">
+  {heading}
+</SectionHeading>
+
+{/* Divi's related-posts grid is three columns wide whatever the post count. */}
+<PostTeaserList
+  posts={posts}
+  moreLabel={moreLabel}
+  variant="card"
+  columns={3}
+  gap="module"
+  headingLevel={3}
+/>

@@ -1,0 +1,68 @@
+---
+/**
+ * The workhorse: every page section is one of these. Full-bleed background,
+ * capped inner container, section rhythm that tightens below 768px.
+ *
+ * Any section given an `id` is an in-page anchor target, so it also gets the
+ * standard offset that keeps it clear of the sticky nav (CLAUDE.md D10).
+ */
+import Container from './Container.astro';
+
+export type Background = 'white' | 'subtle' | 'sunken' | 'feature' | 'brand' | 'brand-alt';
+
+interface Props {
+  id?: string;
+  background?: Background;
+  width?: 'wide' | 'default' | 'prose' | 'full';
+  paddingTop?: 'section' | 'none';
+  paddingBottom?: 'section' | 'none';
+  as?: 'section' | 'div';
+  class?: string;
+}
+
+const {
+  id,
+  background = 'white',
+  width = 'wide',
+  paddingTop = 'section',
+  paddingBottom = 'section',
+  as: Tag = 'section',
+  class: className,
+} = Astro.props;
+
+const backgrounds: Record<Background, string> = {
+  white: 'bg-bg',
+  subtle: 'bg-surface-subtle',
+  sunken: 'bg-surface-sunken',
+  feature: 'bg-surface-feature',
+  // The grounds carry small white text, so they use the AA-safe shades (D27).
+  brand: 'bg-accent',
+  'brand-alt': 'bg-muted',
+};
+
+const padY = {
+  section: 'pt-[var(--space-section-sm)] md:pt-[var(--space-section)]',
+  none: 'pt-0',
+};
+
+const padB = {
+  section: 'pb-[var(--space-section-sm)] md:pb-[var(--space-section)]',
+  none: 'pb-0',
+};
+---
+
+<Tag
+  id={id}
+  class:list={[
+    'w-full',
+    id && 'scroll-mt-[var(--anchor-offset)]',
+    backgrounds[background],
+    padY[paddingTop],
+    padB[paddingBottom],
+    className,
+  ]}
+>
+  <Container width={width}>
+    <slot />
+  </Container>
+</Tag>

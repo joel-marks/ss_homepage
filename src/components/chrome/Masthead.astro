@@ -1,0 +1,43 @@
+---
+/**
+ * Logo left, two-line tagline right, on white. Stacked on phones. Sits in the
+ * `bar` slot of `StickyHeader`, so it slides away with the contact bar
+ * (CLAUDE.md D31).
+ *
+ * The tagline asks for a weight the heading font does not have, so the browser
+ * emboldens it, as on the live site (docs/design-tokens.md §3).
+ */
+import { Image } from 'astro:assets';
+import Container from '../layout/Container.astro';
+
+interface Props {
+  logo: ImageMetadata;
+  logoAlt: string;
+  logoHref: string;
+  logoWidth: number;
+  /** One entry per line. */
+  tagline: string[];
+}
+
+const { logo, logoAlt, logoHref, logoWidth, tagline } = Astro.props;
+---
+
+<header class="w-full bg-bg py-2">
+  <Container width="wide">
+    <div class="flex flex-col items-stretch gap-x-[var(--space-col-x)] md:flex-row md:items-center md:justify-between">
+      <a href={logoHref} class="block min-w-0 shrink">
+        <Image
+          src={logo}
+          alt={logoAlt}
+          width={logoWidth}
+          loading="eager"
+          class="h-auto w-[var(--size-logo-w)]"
+        />
+      </a>
+
+      <p class="m-0 shrink-0 text-end font-heading text-lg font-semibold text-muted-text">
+        {tagline.map((line, i) => <>{i > 0 && <br />}{line}</>)}
+      </p>
+    </div>
+  </Container>
+</header>

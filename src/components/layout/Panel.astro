@@ -1,0 +1,12 @@
+---
+/** White rounded box with the large soft shadow. */
+interface Props {
+  class?: string;
+}
+
+const { class: className } = Astro.props;
+---
+
+<div class:list={['rounded bg-surface p-[var(--space-card-pad-sm)] shadow-card md:p-[var(--space-card-pad)]', className]}>
+  <slot />
+</div>

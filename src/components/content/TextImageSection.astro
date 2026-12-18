@@ -1,0 +1,98 @@
+---
+/**
+ * Optional heading over a two-column text/image row. Opens every brochure page
+ * and also builds the homepage's "Reach Out Today".
+ *
+ * Below 981px the image comes after the text whatever `imageSide` says, unless
+ * `imageFirst` is set, which is how the live site stacks.
+ */
+import { Image } from 'astro:assets';
+import Section, { type Background } from '../layout/Section.astro';
+import Row from '../layout/Row.astro';
+import Col from '../layout/Col.astro';
+import SectionHeading from './SectionHeading.astro';
+
+interface Props {
+  id?: string;
+  heading?: string;
+  headingLevel?: 1 | 2 | 3 | 4;
+  image: ImageMetadata;
+  imageAlt: string;
+  imageSide: 'left' | 'right';
+  /** Stack the image above the text below 981px. */
+  imageFirst?: boolean;
+  /** Four fifths of its column on desktop rather than all of it. */
+  imageInset?: boolean;
+  background?: Background;
+  /** Text column, then image column, as fractional weights. */
+  cols?: [number, number];
+  align?: 'start' | 'center';
+  /** Rendered width of the image column in CSS pixels, for srcset sizing. */
+  imageWidth?: number;
+}
+
+const {
+  id,
+  heading,
+  headingLevel = 2,
+  image,
+  imageAlt,
+  imageSide,
+  imageFirst = false,
+  imageInset = false,
+  background = 'white',
+  cols = [1, 1],
+  align = 'start',
+  imageWidth = 510,
+} = Astro.props;
+
+const imageOrder = imageFirst ? 0 : 2;
+const picture = {
+  src: image,
+  alt: imageAlt,
+  widths: [480, 768, imageWidth * 2],
+  sizes: `(min-width: 981px) ${imageWidth}px, 100vw`,
+  class: imageInset ? 'w-full rounded lg:w-4/5' : 'w-full rounded',
+};
+---
+
+<Section id={id} background={background}>
+  {
+    heading && (
+      <SectionHeading
+        level={headingLevel}
+        size="3xl"
+        face="title"
+        weight="semibold"
+        tracked
+        color="brand"
+        align="start"
+        class="mb-[var(--space-title-gap)] lg:max-w-1/2"
+      >
+        {heading}
+      </SectionHeading>
+    )
+  }
+
+  <Row cols={imageSide === 'left' ? [cols[1], cols[0]] : cols} align={align}>
+    {
+      imageSide === 'left' && (
+        <Col mobileOrder={imageOrder}>
+          <Image {...picture} />
+        </Col>
+      )
+    }
+
+    <Col mobileOrder={1}>
+      <slot />
+    </Col>
+
+    {
+      imageSide === 'right' && (
+        <Col mobileOrder={imageOrder}>
+          <Image {...picture} />
+        </Col>
+      )
+    }
+  </Row>
+</Section>

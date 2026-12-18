@@ -1,0 +1,124 @@
+---
+/**
+ * Document shell: head, fonts, chrome, page slot.
+ *
+ * `<title>` strings are the live site's own (docs/plan.md §3, Metadata); the
+ * site name in metadata is always "Susannah Stobart" (CLAUDE.md D5).
+ */
+import { Font } from 'astro:assets';
+import '../styles/global.css';
+
+import logo from '../assets/images/susannah-logo.png';
+
+import TopContactBar from '../components/chrome/TopContactBar.astro';
+import Masthead from '../components/chrome/Masthead.astro';
+import StickyHeader from '../components/chrome/StickyHeader.astro';
+import SiteHeader from '../components/chrome/SiteHeader.astro';
+import SiteFooter from '../components/chrome/SiteFooter.astro';
+import BackToTop from '../components/chrome/BackToTop.astro';
+
+import {
+  SITE_NAME,
+  SITE_LOCALE,
+  contactItems,
+  tagline,
+  navItems,
+  footerNote,
+  footerLists,
+  copyright,
+  MENU_LABEL,
+  TOP_LABEL,
+} from '../data/site';
+
+interface Props {
+  /** Full <title>, exactly as the live page has it. */
+  title: string;
+  description?: string;
+  /** Canonical path, with leading and trailing slashes. */
+  path: string;
+}
+
+const { title, description, path } = Astro.props;
+
+const canonical = new URL(path, Astro.site).href;
+---
+
+<!doctype html>
+<html lang={SITE_LOCALE}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="canonical" href={canonical} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:title" content={title} />
+    {description && <meta property="og:description" content={description} />}
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content="en_GB" />
+
+    {/* Derived from the logo's speech bubbles; the live site has none (D6). */}
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    {/* Read by the browser's own interface, outside any stylesheet, so it
+        cannot use a custom property. Matches --color-muted in tokens.css. */}
+    <meta name="theme-color" content="#8b66a9" />
+
+    <Font cssVariable="--font-heading-face" preload />
+    <Font cssVariable="--font-body-face" preload={[{ weight: 500, subset: 'latin' }]} />
+    <Font cssVariable="--font-title-face" preload={[{ weight: 600, subset: 'latin' }]} />
+  </head>
+
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    {/* Contact bar, logo band and nav share one sticky shell (D7, D31). */}
+    <StickyHeader>
+      <Fragment slot="bar">
+        <TopContactBar items={contactItems} />
+        <Masthead
+          logo={logo}
+          logoAlt={SITE_NAME}
+          logoHref="/"
+          logoWidth={768}
+          tagline={tagline}
+        />
+      </Fragment>
+
+      <SiteHeader
+        nav={navItems}
+        contacts={contactItems}
+        currentPath={path}
+        menuLabel={MENU_LABEL}
+      />
+    </StickyHeader>
+
+    <main id="main" class="scroll-mt-[var(--anchor-offset)]">
+      <slot />
+    </main>
+
+    <SiteFooter note={footerNote} lists={footerLists} copyright={copyright} />
+
+    <BackToTop label={TOP_LABEL} />
+  </body>
+</html>
+
+<style>
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    z-index: 100;
+    padding: 12px 24px;
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+  }
+
+  .skip-link:focus {
+    left: 0;
+  }
+</style>

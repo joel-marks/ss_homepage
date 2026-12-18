@@ -1,0 +1,44 @@
+---
+/**
+ * Full-bleed contact strip above the logo band, aligned to the content width.
+ * Hidden below 981px, where `MobileNav` lists the same details.
+ */
+import Container from '../layout/Container.astro';
+
+interface Item {
+  label: string;
+  href?: string;
+}
+
+interface Props {
+  items: Item[];
+  align?: 'start' | 'end';
+}
+
+const { items, align = 'end' } = Astro.props;
+---
+
+<div class="hidden w-full bg-muted py-[7px] lg:block">
+  <Container width="wide">
+    <ul
+      class:list={[
+        'm-0 flex list-none flex-wrap items-center gap-x-[var(--space-nav-x)] p-0 text-sm text-on-accent',
+        align === 'end' ? 'justify-end' : 'justify-start',
+      ]}
+    >
+      {
+        items.map((item) => (
+          <li>
+            {item.href ? (
+              <a href={item.href} class="text-on-accent no-underline hover:underline">
+                {item.label}
+              </a>
+            ) : (
+              <span>{item.label}</span>
+            )}
+          </li>
+        ))
+      }
+    </ul>
+  </Container>
+</div>

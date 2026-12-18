@@ -1,0 +1,37 @@
+---
+/**
+ * Arrow circle, title and rich text (slot). The circle is CSS and the arrow a
+ * text character (CLAUDE.md D28), both decorative.
+ */
+interface Props {
+  title: string;
+  headingLevel?: 2 | 3 | 4;
+}
+
+const { title, headingLevel = 3 } = Astro.props;
+const Heading = `h${headingLevel}` as 'h3';
+---
+
+<div class="grid grid-cols-[var(--size-marker)_1fr] gap-x-[var(--space-card-pad-sm)]">
+  <span class="marker" aria-hidden="true">→</span>
+  <div>
+    <Heading class="m-0 mb-2 text-base-lg">{title}</Heading>
+    <slot />
+  </div>
+</div>
+
+<style>
+  .marker {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--size-marker);
+    height: var(--size-marker);
+    border-radius: var(--radius-pill);
+    background-color: var(--color-brand);
+    color: var(--color-on-accent);
+    font-weight: 700;
+    font-size: var(--text-body);
+    line-height: 1;
+  }
+</style>

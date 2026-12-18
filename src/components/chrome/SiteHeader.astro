@@ -1,0 +1,30 @@
+---
+/**
+ * The grey nav band: the part of the header that stays on screen. The nav is
+ * centred; below 981px it collapses to a centred hamburger.
+ */
+import Container from '../layout/Container.astro';
+import PrimaryNav, { type NavItem } from './PrimaryNav.astro';
+import MobileNav from './MobileNav.astro';
+
+interface Props {
+  nav: NavItem[];
+  contacts: { label: string; href?: string }[];
+  currentPath: string;
+  menuLabel: string;
+}
+
+const { nav, contacts, currentPath, menuLabel } = Astro.props;
+---
+
+<div class="relative w-full bg-header-mobile">
+  <Container width="wide">
+    <div class="flex items-center justify-center">
+      <nav aria-label="Primary" class="hidden lg:block">
+        <PrimaryNav items={nav} currentPath={currentPath} layout="bar" />
+      </nav>
+
+      <MobileNav items={nav} contacts={contacts} currentPath={currentPath} label={menuLabel} />
+    </div>
+  </Container>
+</div>

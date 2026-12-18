@@ -1,0 +1,22 @@
+---
+/** A row of logos, stacked on phones. */
+import { Image } from 'astro:assets';
+
+interface Props {
+  logos: { src: ImageMetadata; alt: string }[];
+  /** Rendered width of one logo on desktop, in CSS pixels. */
+  logoWidth?: number;
+}
+
+const { logos, logoWidth = 285 } = Astro.props;
+---
+
+<ul class="m-0 flex list-none flex-col items-center justify-evenly gap-[var(--space-module)] p-0 md:flex-row">
+  {
+    logos.map((logo) => (
+      <li class="min-w-0">
+        <Image src={logo.src} alt={logo.alt} width={logoWidth} densities={[1, 2]} />
+      </li>
+    ))
+  }
+</ul>

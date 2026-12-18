@@ -1,0 +1,48 @@
+---
+/**
+ * Decorative quote mark: a large “ character in place of the live site's icon
+ * font (CLAUDE.md D28). Hidden from assistive tech. It uses the title font,
+ * whose “ is rounded like the live mark; the heading font's is two slanted bars.
+ *
+ * The glyph fills only a small part of its em box, so the box is cropped to the
+ * mark itself; otherwise it would push the text below it a long way down.
+ */
+interface Props {
+  size?: 'sm' | 'md' | 'lg';
+  color?: 'brand' | 'brand-alt' | 'on-accent';
+  class?: string;
+}
+
+const { size = 'md', color = 'brand', class: className } = Astro.props;
+
+const colors = {
+  brand: 'text-brand',
+  'brand-alt': 'text-brand-alt',
+  'on-accent': 'text-on-accent',
+};
+
+// Written out in full: Tailwind only emits theme variables it can find by name.
+const sizes = {
+  sm: 'var(--size-quote-sm)',
+  md: 'var(--size-quote-md)',
+  lg: 'var(--size-quote-lg)',
+};
+---
+
+<span
+  aria-hidden="true"
+  class:list={['quote-mark font-title font-semibold', colors[color], className]}
+  style={`--quote-size: ${sizes[size]}`}>“</span
+>
+
+<style>
+  .quote-mark {
+    display: block;
+    height: 0.41em;
+    margin-block-start: -0.17em;
+    font-size: var(--quote-size);
+    line-height: 1;
+    text-indent: -0.03em;
+    user-select: none;
+  }
+</style>

@@ -1,0 +1,28 @@
+---
+/**
+ * White panel that runs off the left edge of the window. Use as the last child
+ * of a coloured `Section` with no bottom padding, so the panel meets the white
+ * section below it.
+ */
+---
+
+<div class="offset-panel rounded-tr-lg bg-surface pt-[var(--space-module)] pr-[var(--space-card-pad)]">
+  <slot />
+</div>
+
+<style>
+  .offset-panel {
+    position: relative;
+  }
+
+  /* Content to the left of the page never creates a scrollbar, so half the
+   * window is always enough and never too much. */
+  .offset-panel::before {
+    content: '';
+    position: absolute;
+    inset-block: 0;
+    right: 100%;
+    width: 50vw;
+    background-color: inherit;
+  }
+</style>

@@ -1,0 +1,72 @@
+---
+/**
+ * One blog card, in two flavours:
+ *
+ * `outline-soft` blog index and category archive: 2px border, small shadow.
+ * `card`         related posts: white with the large soft shadow.
+ *
+ * Only the archive shows the category after the date.
+ */
+export interface TeaserMeta {
+  date: string;
+  category?: string;
+  categoryHref?: string;
+}
+
+interface Props {
+  title: string;
+  href: string;
+  excerpt: string;
+  meta?: TeaserMeta;
+  moreLabel: string;
+  variant?: 'outline-soft' | 'card';
+  headingLevel?: 2 | 3;
+}
+
+const {
+  title,
+  href,
+  excerpt,
+  meta,
+  moreLabel,
+  variant = 'outline-soft',
+  headingLevel = 2,
+} = Astro.props;
+
+const Heading = `h${headingLevel}` as 'h2';
+
+const shells = {
+  'outline-soft': 'border-2 border-border shadow-sm',
+  card: 'shadow-card',
+};
+---
+
+<article class:list={['h-full rounded bg-surface p-[var(--space-card-pad-sm)]', shells[variant]]}>
+  <Heading class="m-0 text-base-lg">
+    <a href={href} class="text-heading no-underline hover:underline">{title}</a>
+  </Heading>
+
+  {
+    meta && (
+      <p class="mt-2 mb-0 text-sm text-link">
+        <span>{meta.date}</span>
+        {meta.category && (
+          <Fragment>
+            {' | '}
+            <a href={meta.categoryHref} class="text-link no-underline hover:underline">
+              {meta.category}
+            </a>
+          </Fragment>
+        )}
+      </p>
+    )
+  }
+
+  <p class="mt-1 mb-0 text-sm text-fg">{excerpt}</p>
+
+  <p class="m-0 text-sm">
+    <a href={href} class="font-bold text-muted-text no-underline hover:underline">
+      {moreLabel}
+    </a>
+  </p>
+</article>

@@ -1,0 +1,43 @@
+---
+/** Bordered card with a title, text and a button, in the brand blue or purple. */
+import SectionHeading from '../content/SectionHeading.astro';
+import Prose from '../content/Prose.astro';
+import Button from '../content/Button.astro';
+
+interface Props {
+  title: string;
+  text: string;
+  href: string;
+  linkLabel: string;
+  tone?: 'blue' | 'purple';
+  headingLevel?: 2 | 3;
+}
+
+const { title, text, href, linkLabel, tone = 'blue', headingLevel = 2 } = Astro.props;
+const purple = tone === 'purple';
+---
+
+<article
+  class:list={[
+    'h-full rounded-sm border-3 bg-surface p-[var(--space-card-pad-sm)]',
+    purple ? 'border-brand-alt' : 'border-brand',
+  ]}
+>
+  <SectionHeading
+    level={headingLevel}
+    size="2xl"
+    face="title"
+    color={purple ? 'brand-alt' : 'brand'}
+    class="mb-[var(--space-module)]"
+  >
+    {title}
+  </SectionHeading>
+
+  <Prose>
+    <p>{text}</p>
+  </Prose>
+
+  <Button href={href} tone={tone} class="mt-[var(--space-card-pad-sm)]">
+    {linkLabel}
+  </Button>
+</article>

@@ -1,0 +1,111 @@
+---
+/**
+ * A testimonial, in the four designs the site uses:
+ *
+ * `band-lead`    the large opening quote on the purple band, mark at the left.
+ * `band-card`    a white-bordered card on the purple band.
+ * `panel-split`  white panel: mark, name and role left, quote right.
+ * `panel-inline` white panel: mark left, quote and name right.
+ *
+ * The quote is passed through exactly as the source has it, including the
+ * unbalanced quote marks logged in ISSUES.md #4.
+ */
+import Panel from '../layout/Panel.astro';
+import Row from '../layout/Row.astro';
+import QuoteMark from '../content/QuoteMark.astro';
+import SectionHeading from '../content/SectionHeading.astro';
+
+export type TestimonialVariant = 'band-lead' | 'band-card' | 'panel-split' | 'panel-inline';
+
+export interface Testimonial {
+  quote: string;
+  heading?: string;
+  attribution: string;
+  role?: string;
+}
+
+interface Props extends Testimonial {
+  variant: TestimonialVariant;
+  headingLevel?: 2 | 3 | 4;
+}
+
+const { quote, heading, attribution, role, variant, headingLevel = 3 } = Astro.props;
+
+const bandText = 'text-base leading-[var(--text-lead--line-height)] text-on-accent';
+---
+
+{
+  variant === 'band-card' && (
+    <figure class="m-0 h-full rounded border-2 border-on-accent p-[var(--space-card-pad-sm)] shadow-soft">
+      <QuoteMark size="sm" color="on-accent" class="mb-[var(--space-module)]" />
+      <blockquote class="m-0">
+        {heading && (
+          <SectionHeading level={headingLevel} size="xl" align="start" color="on-accent" class="mb-2">
+            {heading}
+          </SectionHeading>
+        )}
+        <p class:list={['m-0 font-light', bandText]}>{quote}</p>
+      </blockquote>
+      <figcaption class:list={['mt-4 font-bold', bandText]}>{attribution}</figcaption>
+    </figure>
+  )
+}
+
+{
+  variant === 'band-lead' && (
+    <figure class="m-0 grid grid-cols-1 gap-[var(--space-module)] lg:grid-cols-[4fr_11fr_4fr]">
+      <QuoteMark size="lg" color="on-accent" />
+      <div>
+        <blockquote class="m-0">
+          {heading && (
+            <SectionHeading level={headingLevel} size="xl" align="start" color="on-accent" class="mb-2">
+              {heading}
+            </SectionHeading>
+          )}
+          <p class:list={['m-0 font-light', bandText]}>{quote}</p>
+        </blockquote>
+        <figcaption class:list={['mt-4 font-bold', bandText]}>{attribution}</figcaption>
+      </div>
+    </figure>
+  )
+}
+
+{
+  variant === 'panel-inline' && (
+    <Panel>
+      <figure class="m-0 grid grid-cols-1 gap-[var(--space-card-pad-sm)] md:grid-cols-[80px_1fr]">
+        <QuoteMark size="md" color="brand" class="md:ml-4" />
+        <div>
+          <blockquote class="m-0">
+            <p class="m-0 text-body text-fg">{quote}</p>
+          </blockquote>
+          <figcaption class="mt-3 text-body font-bold text-fg">{attribution}</figcaption>
+        </div>
+      </figure>
+    </Panel>
+  )
+}
+
+{
+  variant === 'panel-split' && (
+    <Panel>
+      <figure class="m-0">
+        <Row cols={[3, 7]}>
+          <figcaption>
+            <QuoteMark size="sm" color="brand-alt" class="mb-[var(--space-module)]" />
+            <p class="m-0 mb-2 text-lead text-fg">{attribution}</p>
+            {role && <p class="m-0 text-body tracking-title text-link uppercase">{role}</p>}
+          </figcaption>
+          <blockquote class="m-0">
+            {heading && (
+              <SectionHeading level={headingLevel} size="xl" align="start" class="mb-2">
+                {heading}
+              </SectionHeading>
+            )}
+            <p class="m-0 text-lead text-fg">{quote}</p>
+          </blockquote>
+        </Row>
+      </figure>
+    </Panel>
+  )
+}

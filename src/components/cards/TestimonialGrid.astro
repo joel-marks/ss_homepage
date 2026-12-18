@@ -1,0 +1,33 @@
+---
+/** Testimonials in equal-height columns, stacking to one column at ≤980px. */
+import TestimonialCard, { type Testimonial, type TestimonialVariant } from './TestimonialCard.astro';
+
+interface Props {
+  items: Testimonial[];
+  columns?: number;
+  variant: TestimonialVariant;
+  headingLevel?: 2 | 3 | 4;
+  class?: string;
+}
+
+const { items, columns = 1, variant, headingLevel, class: className } = Astro.props;
+---
+
+<div
+  class:list={[
+    'testimonial-grid grid grid-cols-1 gap-[var(--space-module)]',
+    columns > 1 && 'lg:gap-[var(--space-col-x)]',
+    className,
+  ]}
+  style={`--grid-cols: repeat(${columns}, minmax(0, 1fr))`}
+>
+  {items.map((item) => <TestimonialCard {...item} variant={variant} headingLevel={headingLevel} />)}
+</div>
+
+<style>
+  @media (min-width: 981px) {
+    .testimonial-grid {
+      grid-template-columns: var(--grid-cols);
+    }
+  }
+</style>
