@@ -1,0 +1,16 @@
+<!-- OpenSendForm snippet supplied by Joel 2026-12-18 for the contact/pricing page (/contact/).
+     The key is a public form key (it is in the page source of any site using the form).
+     Field labels and button text below are NEW visible text: they need Joel's approval before shipping.
+     Style from tokens (see the reference's src/styles/osf.css); osf.js handles fetch submission and Turnstile. -->
+<form action="https://app.opensendform.com/v1/form/osf_1caea392951b6b13169db3a143cb1ca9/submit" method="post"
+      data-osf-key="osf_1caea392951b6b13169db3a143cb1ca9" data-osf-url="https://app.opensendform.com">
+  <label>Your email
+    <input type="email" name="email" required>
+  </label>
+  <label>Message
+    <textarea name="message" required></textarea>
+  </label>
+  <input type="text" name="_osf_hp" style="display:none" aria-hidden="true" tabindex="-1" autocomplete="off">
+  <button type="submit">Send</button>
+</form>
+<script src="https://app.opensendform.com/embed/osf.js?v=0.2.1" defer></script>

@@ -4,6 +4,7 @@ import { createReadStream, existsSync, statSync } from 'node:fs';
 import path from 'node:path';
 
 import { fileURLToPath } from 'node:url';
+import { WIDTHS } from './site.mjs';
 const ROOT = fileURLToPath(new URL('../dist', import.meta.url));
 const OUT = process.env.SHOT_DIR || '/tmp/shots';
 
@@ -23,7 +24,7 @@ const browser = await chromium.launch();
 const pages = process.argv.slice(2);
 const errors = [];
 for (const route of pages) {
-  for (const width of [390, 1440]) {
+  for (const width of WIDTHS) {
     const page = await browser.newPage({ viewport: { width, height: 900 } });
     page.on('pageerror', (e) => errors.push(`${route} ${width}: ${e.message}`));
     page.on('console', (m) => { if (m.type() === 'error') errors.push(`${route} ${width} console: ${m.text()}`); });
