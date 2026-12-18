@@ -120,11 +120,11 @@ A hidden "Success!" message that belonged to it has gone too.
 
 **Approved / Revert:** ______________________
 
-### 11b. Blog posts are narrower and centred
+### 11b. Blog post text is narrower and centred
 
-**What changed:** On a computer, the title, date, text, pictures and previous/next links of a blog post now sit in a single centred column, about 620 pixels wide. The Related Posts cards underneath stay full width. On phones and tablets nothing changes.
+**What changed:** On a computer, the text of a blog post (paragraphs, lists, quotes, pictures and the headings inside the post) now sits in a single centred column, about 620 pixels wide. The blue title band with the title and date, the previous/next links and the Related Posts cards keep their full width, as on the current site. On phones and tablets nothing changes.
 
-**Why:** On the current site the text runs the full width of the page, which makes long lines hard to read. Long post titles now take more lines, because they share the narrower column.
+**Why:** On the current site the text runs the full width of the page, which makes long lines hard to read.
 
 **Approved / Revert:** ______________________
 
