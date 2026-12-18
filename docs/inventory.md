@@ -19,7 +19,7 @@ Discovery run 2026-12-18 with `npm run discover` (scripts/discover.mjs): a recur
 | /author/admin/ | `author-admin` | **Sitemap only**; — | Author archive, lists 3 posts. Not linked from any page. |
 | /blog/ | `blog` | Sitemap + crawl; header (12 pages), footer-js (12 pages) | Blog index; 6 posts, no pagination (/blog/page/2/ canonicalises to /blog/). |
 | /category/blog/ | `category-blog` | **Sitemap only**; — | Category archive, lists the 6 posts. Not linked from any page. |
-| /communication/ | `communication` | Sitemap + crawl; header (12 pages), body (2 pages), footer-js (12 pages) | Nav label: Speech & Language Therapy. |
+| /communication/ | `communication` | Sitemap + crawl; header (12 pages), body (2 pages), footer-js (12 pages) | Nav label: "Speech and Language Therapy"; page title "SLT". |
 | /contact/ | `contact` | Sitemap + crawl; header (12 pages), body (1 pages), footer-js (12 pages) | **Contact / pricing page** (nav label "Contact and Fees", footer "Pricing and Contact"). Has the fees; the new OpenSendForm form goes here. |
 | /solution-focused-practice/ | `solution-focused-practice` | Sitemap + crawl; header (12 pages), body (2 pages), footer-js (12 pages) |  |
 
@@ -30,7 +30,7 @@ Discovery run 2026-12-18 with `npm run discover` (scripts/discover.mjs): a recur
 
 ## Notes on how links are built
 
-- The header menu holds 6 links (Home, About, Speech & Language Therapy, Solution Focused Practice, Blog, Contact and Fees), repeated on every page. There is no top-bar link.
+- The header menu holds 6 links (Home, About, Speech and Language Therapy → /communication/, Solution Focused Practice, Blog, Contact and Fees), and is rendered twice on every page (desktop and mobile). The top contact bar holds a mailto, a tel and a Google Maps link, so it adds no pages.
 - The footer link lists ("Explore Our Services", "Stay Informed") are **not `<a>` tags**: they are Divi "clickable" text modules whose targets sit in a JS array (`et_link_options_data`). A crawl of anchors alone misses them; the script reads that array too. Logged in ISSUES.md.
 - Footer "Upcoming workshops" points off-site to the sister site: https://refindyourway.co.uk/solution-focused-brief-therapy-training/. The homepage also links to https://refindyourway.co.uk/.
 - Other external links: https://maps.app.goo.gl/uNKirJ2qkBAXkY3V9, https://www.ucl.ac.uk/pals/study/masters/msc-speech-and-language-sciences, https://www.oxfordhealth.nhs.uk/stroke-rehabilitation-unit-osru/.
