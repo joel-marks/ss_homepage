@@ -74,7 +74,7 @@ A hidden "Success!" message that belonged to it has gone too.
 
 ### 7. Quote marks and arrow circles redrawn
 
-**What changed:** The large quote marks beside testimonials, and the arrows in circles on the Solution Focused Practice page, now use ordinary text characters. They look close to the originals but not identical.
+**What changed:** The large quote marks beside testimonials, and the arrows in circles on the Solution Focused Practice page, are redrawn: the quote marks use an ordinary text character and the arrows are drawn in CSS (a stem and a chevron in a circle), including the back-to-top button. They look close to the originals but not identical.
 
 **Why:** The originals came from an icon font that the new site does not need to load.
 

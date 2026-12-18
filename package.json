@@ -20,6 +20,7 @@
     "capture": "node scripts/capture.mjs",
     "extract-text": "node scripts/extract-text.mjs",
     "verify-text": "node scripts/verify-text.mjs",
+    "verify-arrows": "node scripts/verify-arrows.mjs",
     "make-favicon": "node scripts/make-favicon.mjs"
   },
   "devDependencies": {

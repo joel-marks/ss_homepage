@@ -1,0 +1,107 @@
+---
+/**
+ * Arrow in a circle, drawn in CSS (CLAUDE.md D35). Decorative: it is always
+ * `aria-hidden`, and the accessible name stays on the control around it.
+ *
+ * The arrow is a stem plus a chevron made from two pseudo-elements, so its
+ * ink box is exactly the element box and grid `place-items: center` centres
+ * it. A text glyph cannot be centred reliably because of font metrics.
+ * It is drawn pointing up and the whole arrow is rotated for the other
+ * directions, so the centre does not move.
+ *
+ * Sizes, stroke, proportions and colours come from tokens. Context can recolour
+ * it (a hover state, say) by setting `--arrow-circle-bg` / `--arrow-circle-fg`
+ * on an ancestor.
+ */
+interface Props {
+  direction?: 'up' | 'right' | 'down' | 'left';
+  size?: 'sm' | 'md';
+  tone?: 'accent' | 'brand';
+}
+
+const { direction = 'right', size = 'sm', tone = 'accent' } = Astro.props;
+---
+
+<span class={`circle circle-${size} tone-${tone}`} data-direction={direction} aria-hidden="true">
+  <span class="arrow"></span>
+</span>
+
+<style>
+  .circle {
+    --_size: var(--size-marker);
+    --_stroke: var(--size-arrow-stroke-sm);
+    --_bg: var(--color-accent);
+
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: var(--_size);
+    height: var(--_size);
+    border-radius: var(--radius-pill);
+    background-color: var(--arrow-circle-bg, var(--_bg));
+    color: var(--arrow-circle-fg, var(--color-on-accent));
+  }
+
+  .circle-md {
+    --_size: var(--size-float);
+    --_stroke: var(--size-arrow-stroke-md);
+  }
+
+  .tone-brand {
+    --_bg: var(--color-brand);
+  }
+
+  /* The arrow box is the ink box: --_w wide at the chevron tips, --_h from
+   * the tip to the end of the stem. */
+  .arrow {
+    --_h: calc(var(--_size) * var(--arrow-length-ratio));
+    --_w: calc(var(--_size) * var(--arrow-head-ratio));
+    /* Side of the square whose two borders form the chevron: width / sqrt 2. */
+    --_side: calc(var(--_w) * 0.70711);
+    --_angle: 0deg;
+
+    position: relative;
+    display: block;
+    width: var(--_w);
+    height: var(--_h);
+    /* Optical correction: a chevron puts its ink towards the tip, so the arrow
+     * sits a little towards the tail. Positive moves it down the up arrow's
+     * stem, before the rotation. */
+    transform: rotate(var(--_angle)) translateY(calc(var(--_h) * var(--arrow-optical-shift)));
+  }
+
+  .circle[data-direction='right'] .arrow { --_angle: 90deg; }
+  .circle[data-direction='down'] .arrow { --_angle: 180deg; }
+  .circle[data-direction='left'] .arrow { --_angle: 270deg; }
+
+  .arrow::before,
+  .arrow::after {
+    content: '';
+    position: absolute;
+  }
+
+  /* The chevron: a square's top and left borders, turned 45 degrees about its
+   * centre. The centre sits side / sqrt 2 below the arrow box top (that is,
+   * the square moves down by side x 0.20711 first), which puts the outer
+   * corner, the tip, on the top edge of the arrow box. */
+  .arrow::after {
+    left: calc(50% - var(--_side) / 2);
+    top: 0;
+    width: var(--_side);
+    height: var(--_side);
+    box-sizing: border-box;
+    border-top: var(--_stroke) solid currentColor;
+    border-left: var(--_stroke) solid currentColor;
+    transform-origin: 50% 50%;
+    transform: translateY(calc(var(--_side) * 0.20711)) rotate(45deg);
+  }
+
+  /* The stem runs from just inside the tip to the end of the arrow box. */
+  .arrow::before {
+    left: calc(50% - var(--_stroke) / 2);
+    top: var(--_stroke);
+    width: var(--_stroke);
+    bottom: 0;
+    background-color: currentColor;
+  }
+</style>

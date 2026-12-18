@@ -129,6 +129,13 @@
   --size-quote-lg: 325px;
   /* The arrow circle in front of a feature item (D28). */
   --size-marker: 24px;
+  /* The CSS-drawn arrow inside those circles (D35). Length and head width are
+   * ratios of the circle; the optical shift is a ratio of the arrow length. */
+  --size-arrow-stroke-sm: 2px;
+  --size-arrow-stroke-md: 3px;
+  --arrow-length-ratio: 0.5;
+  --arrow-head-ratio: 0.3;
+  --arrow-optical-shift: 0.02;
   --size-nav-underline: 2px;
   --size-float: 48px;
 
