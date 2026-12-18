@@ -182,3 +182,17 @@ All eight questions were answered on 2026-12-18. CLAUDE.md holds the binding wor
 | Q8. Form key and fields | Key ending `1ca9`; sends name, email and message | D32 |
 
 Still useful before launch, if they can be found: the three originals in MISSING-MEDIA.md.
+
+## 7. Differences from this plan in the build
+
+- **`PostTeaserList` was adapted, not reused unchanged.** Its variant list and default named a card style that this site's `PostTeaser` does not have.
+- **`global.css` changed in three places.** Body text is weight 500, font smoothing matches the live site, and headings no longer use balanced wrapping, so they break where the live ones do.
+- **`--text-nav` has a steeper ramp** (15px at 981px to 17px at 1350px). The proposed ramp gave about 16px at 981px, too wide for six labels on one line.
+- **New tokens:** `--space-nav-x`, `--space-nav-y`, `--space-title-gap`, `--size-quote-sm`, `--size-quote-md`, `--size-quote-lg` and `--size-marker`.
+- **Quote marks use Quicksand, not the heading font.** Questrial's “ is two slanted bars; Quicksand's is rounded like the live mark.
+- **`Panel` and `OffsetPanel` are in `components/layout/`.** `OffsetPanel` takes the position of the live panel but not its extra space below.
+- **`excerptShort` is optional** (ISSUES.md #35).
+- **Heading levels below `<h1>` run in order.** Service cards and homepage testimonials are `<h2>`, and "Empowering Change Through Solution Focused Conversations" is a paragraph, because it sits above the heading it introduces. The look and text are unchanged.
+- **Section spacing is a little tighter than live.** The live site adds 27px of row padding inside each section's 54px; the rebuild uses the 54px token only.
+- **TypeScript stays at 6**, as in the reference. Version 7 exists, but `@astrojs/check` does not support it yet.
+- **`verify-text` also compares whole paragraphs and browser titles**, so a lost space beside a link fails the check.

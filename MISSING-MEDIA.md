@@ -11,3 +11,5 @@ Please download the originals (from the WordPress media library, or Susannah's o
 | `Stepping-stones.jpg` | https://i0.wp.com/susannahstobart.co.uk/wp-content/uploads/2023/07/Stepping-stones.jpg?resize=502%2C206&ssl=1 | /2023/07/25/finding-a-bridge-over-troubled-waters/ | Image in the post body, rendered at 502 × 206. Live `alt=""`. |
 
 The other four posts have no images.
+
+Checked again 2026-12-18 at the build: still missing. The two posts are published without them, with no placeholder or gap. To add one later, put the file in `src/assets/images/` and an image line in the post's Markdown.

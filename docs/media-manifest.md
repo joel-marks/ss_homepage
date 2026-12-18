@@ -36,7 +36,7 @@ Both were on no captured page. Joel decided on 2026-12-18 not to use them, and t
 ## Not an uploaded file, not retrieved
 
 - **Gravatar** (`secure.gravatar.com/avatar/b31e...?s=500&d=mm&r=g`): `og:image` and the avatar on the author archive. A third-party default ("mystery man") avatar, not site content. Not needed.
-- **Favicon**: the live site has none. `/favicon.ico` returns 200 with an empty body, and no `<link rel="icon">` is in the page head. Per CLAUDE.md D6, derive one from `susannah-logo.png` at build time and log it.
+- **Favicon**: the live site has none. `/favicon.ico` returns 200 with an empty body, and no `<link rel="icon">` is in the page head. Per CLAUDE.md D6, one is derived from `logo-sp-bubbles.png` by `scripts/make-favicon.mjs` and logged (ISSUES.md #36).
 - **`blob:` image** on /2025/06/26/whats-in-a-word/. Corrected 2026-12-18: this is not a runtime artefact but a broken content image. The post has a 15 × 15 `<img>` with `alt="Wave Gesture outline"` whose `src` is a `blob:` URL pasted in from the editor, so it has never loaded for a visitor and there is no file to retrieve. Logged in ISSUES.md #23.
 
 ## Not retrievable

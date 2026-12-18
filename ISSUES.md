@@ -51,3 +51,11 @@ Logged 2026-12-18 during discovery and capture. Per CLAUDE.md rule 2, none of th
 ## Found during the build, 2026-12-18
 
 32. **Two dead links repointed (CLAUDE.md D29).** The footer's "Upcoming workshops" and "Find out more" on /solution-focused-practice/ went to the 404 in #24. In the rebuild both go to https://refindyourway.co.uk/training/, with their text unchanged. The address printed in the post "Don’t Worry, Be Happy" is unchanged, and still leads nowhere if a reader types it in.
+33. **More typos in the blog posts**, all kept verbatim:
+    - "It ain’t what you do…": "result from to damage to the nerves"; "LSVT Loud®is" and "LSVT Loud®clinician", each missing a space.
+    - "Finding a ‘Bridge Over Troubled Waters’": "aphasia , apraxia" has a space before the comma; "find ways to best to support".
+    - "Don’t Worry, Be Happy": a stray space before the closing quote in "helpful for your Mum? ”"; "‘Scale questions’ are signature of SFBT".
+    - "What’s in a Word": "being able remember"; "Lesley Garrett" and then "Lesley Garret"; "my work as a Speech and Language Therapy and Solution Focused practitioner"; the quotation starting "“this one is north of this one" is never closed.
+34. **Out-of-date wording in "Don’t Worry, Be Happy".** It says more training dates "are planned for 2025". Kept verbatim.
+35. **No short excerpt for the two oldest posts.** The live site never shows "It ain’t what you do…" or "‘Let’s Get Loud’" under "Related Posts", so there was no short version to copy. The rebuild never shows them there either.
+36. **The new favicon needs client review** (CLAUDE.md D6). It is the two speech bubbles from `logo-sp-bubbles.png`. At 16px the paler bubble is faint on a light browser tab.
