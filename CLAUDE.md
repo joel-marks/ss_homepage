@@ -76,6 +76,12 @@ Decided by Joel on 2026-12-18 in the build brief, which numbered them D1 to D8. 
 
 Not inherited, because they are specific to refindyourway: its colours and gradients, the Training page treatments (D5, D18, D19, D27, D28), the terms PDF (D23), the homepage leaf row (D16), the book-cover shadow (D20) and its anchor names.
 
+## Git workflow
+- All changes are made on a descriptively named branch, never directly on main.
+- When the work is done: push the branch, open a pull request with `gh` (a clear title, and a body summarising the changes and how to check them on local), and give Joel the PR link.
+- Never merge without Joel's explicit approval in chat ("merge" or similar). Once approved: run `gh pr merge` with `--squash` and `--delete-branch`, check out main, pull, and confirm the deploy workflow run starts (`gh run list`), then report its result.
+- If a merge conflicts, stop and report; never force-push main.
+
 ## Key files
 - docs/inventory.md: every page URL and how it was found
 - docs/media-manifest.md: every image and where it is used
