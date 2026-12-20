@@ -92,6 +92,10 @@ const EXPECTED = {
  */
 const COPYRIGHT_LIVE = /^© \d{4} S\. Stobart \| web services Joel Marks \| carbon neutral hosting$/;
 const COPYRIGHT_BUILT = `© ${new Date().getFullYear()} S. Stobart | web services Joel Marks`;
+/** In the build the name is a link (D37), so the line is two text nodes. */
+const CREDIT_NAME = 'Joel Marks';
+const CREDIT_HREF = 'https://www.linkedin.com/in/joelbmarks/';
+const COPYRIGHT_BUILT_NODES = [COPYRIGHT_BUILT.slice(0, -CREDIT_NAME.length).trim(), CREDIT_NAME];
 
 function normalise(text) {
   return text.replace(/\u00a0/g, ' ').replace(/[ \t\r\n\f]+/g, ' ').trim();
@@ -102,6 +106,10 @@ async function parsePage(file) {
   const body = doc.querySelector('body') ?? doc;
   return {
     title: normalise(decode(doc.querySelector('title')?.text ?? '')),
+    creditLinks: body
+      .querySelectorAll('footer a')
+      .filter((a) => a.getAttribute('href') === CREDIT_HREF)
+      .map((a) => normalise(decode(a.text))),
     nodes: walk(body)
       .map((node) => normalise(node.text))
       .filter(Boolean),
@@ -163,9 +171,14 @@ for (const { slug, dist } of PAGES) {
 
   // Node by node, after the declared differences and the copyright line.
   const liveNodes = live.nodes.filter((t) => !COPYRIGHT_LIVE.test(t));
-  const builtNodes = built.nodes.filter((t) => t !== COPYRIGHT_BUILT);
+  const builtNodes = missing(built.nodes, COPYRIGHT_BUILT_NODES);
   if (live.nodes.length - liveNodes.length !== 1) problems.push('live copyright line not found once');
-  if (built.nodes.length - builtNodes.length !== 1) problems.push('built copyright line not found once');
+  if (
+    built.nodes.length - builtNodes.length !== COPYRIGHT_BUILT_NODES.length ||
+    built.blocks.filter((t) => t === COPYRIGHT_BUILT).length !== 1
+  )
+    problems.push('built copyright line not found once');
+  if (built.creditLinks.join() !== CREDIT_NAME) problems.push('footer credit link not found once');
 
   for (const t of withoutDeclared(missing(liveNodes, builtNodes), EXPECTED.removed, slug))
     problems.push(`live only : ${JSON.stringify(t)}`);

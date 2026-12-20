@@ -60,6 +60,14 @@ A hidden "Success!" message that belonged to it has gone too.
 
 **Approved / Revert:** ______________________
 
+### 5a. "Joel Marks" at the bottom of the page is now a link
+
+**What changed:** In the last line on every page, "Joel Marks" opens Joel's LinkedIn profile in a new tab. The wording is the same. The name is white, a little brighter than the rest of the line, and is underlined when pointed at.
+
+**Why:** Joel asked for the web services credit to link to their profile.
+
+**Approved / Revert:** ______________________
+
 ## Colours and look
 
 ### 6. Slightly darker blue, purple and grey behind white text
