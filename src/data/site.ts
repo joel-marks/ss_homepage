@@ -25,13 +25,16 @@ export const contactItems = [
 
 export const tagline = ['Speech & Language Therapy', 'Solution Focused Practice'];
 
+/** The one nav item that stays in the bar on small screens (D36). */
+export const CONTACT_PATH = '/contact/';
+
 export const navItems: NavItem[] = [
   { label: 'Home', href: '/' },
   { label: 'About', href: '/about/' },
   { label: 'Speech and Language Therapy', href: '/communication/' },
   { label: 'Solution Focused Practice', href: '/solution-focused-practice/' },
   { label: 'Blog', href: '/blog/' },
-  { label: 'Contact and Fees', href: '/contact/' },
+  { label: 'Contact and Fees', href: CONTACT_PATH },
 ];
 
 /** Accessible names; not visible text. */

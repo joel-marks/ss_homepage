@@ -37,7 +37,7 @@ Two rules apply to every copied file and do not count as adaptations: comments t
 |---|---|
 | `StickyHeader` | Custom element renamed from `rfyw-header` to `site-header`. Its `bar` slot holds the top bar **and** the logo band (D31) |
 | `BackToTop` | Element renamed to `site-to-top`. Behaviour unchanged |
-| `MobileNav` | Element renamed to `site-nav`. Hamburger centred in the nav band. The panel also lists email, phone and location, which the hidden top bar would otherwise take away from phone users |
+| `MobileNav` | Element renamed to `site-nav`. Hamburger at the right-hand edge of the nav band, with the contact link beside it (D36). The panel also lists email, phone and location, which the hidden top bar would otherwise take away from phone users |
 | `PrimaryNav` | Heading font, 17px, centred, dark idle colour, blue active colour. Keeps the 2px underline. Scroll-spy comments removed |
 | `SiteHeader` | Reduced to the grey nav band; the logo moves to `Masthead` |
 | `TopContactBar` | Aligned to the 1080px content width instead of the window edge |

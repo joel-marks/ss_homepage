@@ -4,6 +4,11 @@
  * toggle button and the nav panel. No framework, per CLAUDE.md.
  *
  * The hamburger is three CSS bars, not a drawn SVG and not an icon library.
+ * All three sit on the same centre line; the outer two are moved off it by one
+ * gap plus one bar, and open into an X by dropping that move and rotating.
+ *
+ * The bar item (the contact page) stays visible next to the toggle and is left
+ * out of the panel (CLAUDE.md D36).
  *
  * The panel also lists the contact details, because the top bar that holds them
  * on desktop is not shown below 981px (docs/plan.md §2).
@@ -18,12 +23,19 @@ interface Props {
   contacts: { label: string; href?: string }[];
   currentPath: string;
   label: string;
+  /** Shown beside the toggle instead of in the panel. */
+  barHref: string;
 }
 
-const { items, contacts, currentPath, label } = Astro.props;
+const { items, contacts, currentPath, label, barHref } = Astro.props;
+
+const barItems = items.filter((item) => item.href === barHref);
+const panelItems = items.filter((item) => item.href !== barHref);
 ---
 
 <site-nav>
+  <PrimaryNav items={barItems} currentPath={currentPath} layout="bar" />
+
   <button
     type="button"
     class="nav-toggle"
@@ -35,18 +47,18 @@ const { items, contacts, currentPath, label } = Astro.props;
   </button>
 
   <div id="mobile-nav-panel" class="nav-panel" hidden>
-    <PrimaryNav items={items} currentPath={currentPath} layout="panel" />
+    <PrimaryNav items={panelItems} currentPath={currentPath} layout="panel" />
 
     <ul class="mt-4 mb-0 flex list-none flex-col gap-y-1 border-t-2 border-border p-0 pt-4">
       {
         contacts.map((item) => (
           <li>
             {item.href ? (
-              <a href={item.href} class="block py-1 text-body text-link no-underline hover:underline">
+              <a href={item.href} class="flex min-h-[var(--size-tap)] items-center text-body text-link no-underline hover:underline">
                 {item.label}
               </a>
             ) : (
-              <span class="block py-1 text-body">{item.label}</span>
+              <span class="flex min-h-[var(--size-tap)] items-center text-body">{item.label}</span>
             )}
           </li>
         ))
@@ -57,7 +69,9 @@ const { items, contacts, currentPath, label } = Astro.props;
 
 <style>
   site-nav {
-    display: block;
+    display: flex;
+    align-items: center;
+    gap: var(--space-nav-x);
   }
 
   /* The desktop nav takes over at the primary breakpoint. */
@@ -69,10 +83,13 @@ const { items, contacts, currentPath, label } = Astro.props;
 
   .nav-toggle {
     display: flex;
+    flex: none;
     align-items: center;
     justify-content: center;
-    width: 44px;
-    height: 44px;
+    width: var(--size-tap);
+    height: var(--size-tap);
+    /* The bars, not the tap area, line up with the right edge of the content. */
+    margin-inline-end: calc((var(--size-burger-w) - var(--size-tap)) / 2);
     padding: 0;
     background: none;
     border: 0;
@@ -80,28 +97,32 @@ const { items, contacts, currentPath, label } = Astro.props;
     color: var(--color-fg-mobile-nav);
   }
 
-  .bars,
-  .bars::before,
-  .bars::after {
+  .bars {
+    /* Distance from the centre line to the centre of an outer bar. */
+    --burger-offset: calc(var(--space-burger-gap) + var(--size-burger-bar));
+    position: relative;
     display: block;
-    width: 24px;
-    height: 2px;
+    width: var(--size-burger-w);
+    height: var(--size-burger-bar);
     background-color: currentColor;
-    transition: transform 150ms ease;
   }
 
   .bars::before,
   .bars::after {
     content: '';
-    position: relative;
+    position: absolute;
+    inset: 0;
+    background-color: currentColor;
+    transform-origin: center;
+    transition: transform var(--duration-toggle) ease;
   }
 
   .bars::before {
-    top: -7px;
+    transform: translateY(calc(-1 * var(--burger-offset))) rotate(0deg);
   }
 
   .bars::after {
-    top: 5px;
+    transform: translateY(var(--burger-offset)) rotate(0deg);
   }
 
   [aria-expanded='true'] .bars {
@@ -109,11 +130,11 @@ const { items, contacts, currentPath, label } = Astro.props;
   }
 
   [aria-expanded='true'] .bars::before {
-    transform: translateY(7px) rotate(45deg);
+    transform: translateY(0) rotate(45deg);
   }
 
   [aria-expanded='true'] .bars::after {
-    transform: translateY(-5px) rotate(-45deg);
+    transform: translateY(0) rotate(-45deg);
   }
 
   .nav-panel {
@@ -122,6 +143,8 @@ const { items, contacts, currentPath, label } = Astro.props;
     top: 100%;
     z-index: 20;
     padding: var(--space-card-pad-sm) var(--space-page-x);
+    /* Room for the longest label on one line at 320px. */
+    padding-inline-end: var(--space-card-pad-sm);
     background-color: var(--color-header-mobile);
     box-shadow: var(--shadow-nav-scrolled);
     /* On a short screen the panel scrolls rather than running off the bottom. */

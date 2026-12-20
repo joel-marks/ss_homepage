@@ -1,11 +1,13 @@
 ---
 /**
  * The grey nav band: the part of the header that stays on screen. The nav is
- * centred; below 981px it collapses to a centred hamburger.
+ * centred; below 981px it collapses to the contact link and a hamburger at the
+ * right-hand edge (CLAUDE.md D36).
  */
 import Container from '../layout/Container.astro';
 import PrimaryNav, { type NavItem } from './PrimaryNav.astro';
 import MobileNav from './MobileNav.astro';
+import { CONTACT_PATH } from '../../data/site';
 
 interface Props {
   nav: NavItem[];
@@ -19,12 +21,18 @@ const { nav, contacts, currentPath, menuLabel } = Astro.props;
 
 <div class="relative w-full bg-header-mobile">
   <Container width="wide">
-    <div class="flex items-center justify-center">
+    <div class="flex items-center justify-end lg:justify-center">
       <nav aria-label="Primary" class="hidden lg:block">
         <PrimaryNav items={nav} currentPath={currentPath} layout="bar" />
       </nav>
 
-      <MobileNav items={nav} contacts={contacts} currentPath={currentPath} label={menuLabel} />
+      <MobileNav
+        items={nav}
+        contacts={contacts}
+        currentPath={currentPath}
+        label={menuLabel}
+        barHref={CONTACT_PATH}
+      />
     </div>
   </Container>
 </div>
