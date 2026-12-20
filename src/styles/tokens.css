@@ -138,6 +138,11 @@
   --arrow-optical-shift: 0.02;
   --size-nav-underline: 2px;
   --size-float: 48px;
+  /* Smallest tap target, and the hamburger's bars (D36). */
+  --size-tap: 44px;
+  --size-burger-w: 24px;
+  --size-burger-bar: 2px;
+  --space-burger-gap: 5px;
 
   /* Radii */
   --radius-sm: 4px;
@@ -161,6 +166,7 @@
   --topbar-h: 0px;
   --anchor-offset: calc(var(--nav-h) + 10vh);
   --duration-chrome: 250ms;
+  --duration-toggle: 150ms;
   --ease-chrome: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -173,5 +179,6 @@
 @media (prefers-reduced-motion: reduce) {
   :root {
     --duration-chrome: 0ms;
+    --duration-toggle: 0ms;
   }
 }
