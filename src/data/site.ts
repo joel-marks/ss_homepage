@@ -66,8 +66,14 @@ export const footerLists: FooterList[] = [
   },
 ];
 
-/** The year is derived at build time (D14); "| carbon neutral hosting" is dropped (D15). */
-export const copyright = `© ${new Date().getFullYear()} S. Stobart | web services Joel Marks`;
+/**
+ * The year is derived at build time (D14); "| carbon neutral hosting" is dropped
+ * (D15). The credit's name is split out so that it can be a link (D37).
+ */
+export const copyright = {
+  lead: `© ${new Date().getFullYear()} S. Stobart | web services `,
+  credit: { text: 'Joel Marks', href: 'https://www.linkedin.com/in/joelbmarks/' },
+};
 
 export const READ_MORE = 'read more';
 export const RELATED_POSTS = 'Related Posts';
