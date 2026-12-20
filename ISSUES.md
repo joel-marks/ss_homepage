@@ -59,3 +59,7 @@ Logged 2026-12-18 during discovery and capture. Per CLAUDE.md rule 2, none of th
 34. **Out-of-date wording in "Don’t Worry, Be Happy".** It says more training dates "are planned for 2025". Kept verbatim.
 35. **No short excerpt for the two oldest posts.** The live site never shows "It ain’t what you do…" or "‘Let’s Get Loud’" under "Related Posts", so there was no short version to copy. The rebuild never shows them there either.
 36. **The new favicon needs client review** (CLAUDE.md D6). It is the two speech bubbles from `logo-sp-bubbles.png`. At 16px the paler bubble is faint on a light browser tab.
+
+## Deployment
+
+37. Custom domain susannahstobart.co.uk is not verified for joel-marks on GitHub Pages (state: null; TXT: missing). Risk: domain takeover while DNS points at GitHub. MUST be resolved: add TXT _github-pages-challenge-joel-marks.susannahstobart.co.uk in cPanel, then Verify under Profile Settings → Pages. Logged 2026-12-20.
