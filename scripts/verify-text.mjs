@@ -62,6 +62,8 @@ const EXPECTED = {
     { text: 'Email Address', count: 1, pages: ['contact'] },
     { text: 'Message', count: 1, pages: ['contact'] },
     { text: 'Submit', count: 1, pages: ['contact'] },
+    // openSendForm's no-JavaScript line, removed by its starter (D38).
+    { text: 'This form needs JavaScript.', count: 1, pages: ['contact'] },
   ],
   /** On the live site, not in the build. */
   removed: [
