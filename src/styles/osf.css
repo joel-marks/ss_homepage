@@ -1,11 +1,11 @@
 /*
- * Token styling for what OpenSendForm's osf.js renders (CLAUDE.md D19, D38).
+ * Token styling for what openSendForm renders (CLAUDE.md D19, D38, D39).
  *
  * osf.js injects its own unlayered <style> at runtime, after this file. These
  * rules therefore stay out of any @layer and are scoped under `.osf-form`, the
- * wrapper in ContactForm.astro, so they win on specificity. The starter's
- * connection messages can land outside the <form>, but stay in that wrapper. The Turnstile widget's insides are a cross-origin
- * iframe and cannot be styled; only its box is placed here.
+ * wrapper in ContactForm.astro, so they win on specificity. OSF places
+ * Turnstile and the button itself; the widget is a cross-origin iframe and cannot
+ * be styled.
  */
 
 .osf-form {
@@ -13,61 +13,13 @@
   --osf-radius: var(--radius);
   --osf-accent: var(--color-accent);
   --osf-on-accent: var(--color-on-accent);
-  --osf-surface: var(--color-surface);
   --osf-border: var(--color-border-card);
-  --osf-overlay-bg: var(--color-surface-translucent);
 }
 
-/* The submit button sits at the right; Turnstile joins it on the same row, or
- * goes on the line above where the two do not fit. */
-.osf-form .osf-submit {
-  text-align: end;
-}
-
-.osf-form .osf-row {
-  justify-content: flex-end;
-  gap: calc(var(--spacing) * 4);
-}
-
-.osf-form .osf-row > .osf-cf,
-.osf-form .osf-row > button {
-  flex: 0 0 auto;
-}
-
-/* Connection messages and their buttons. */
-.osf-form .osf-panel {
-  margin: calc(var(--spacing) * 4) 0 0;
-  padding: calc(var(--spacing) * 4);
-  background: var(--color-surface);
-  font-size: var(--text-body);
-  line-height: var(--text-body--line-height);
-  text-align: start;
-}
-
-.osf-form .osf-panel p {
-  margin: calc(var(--spacing) * 2) 0 calc(var(--spacing) * 4);
-}
-
-.osf-form .osf-panel :is(button, a) {
-  border: 0;
-  border-radius: var(--radius-pill);
-  padding: calc(var(--spacing) * 3) calc(var(--spacing) * 6);
-  background: var(--color-accent);
-  color: var(--color-on-accent);
-  font-size: var(--text-button);
-  line-height: var(--text-button--line-height);
-  font-weight: 700;
-  text-decoration: none;
-  cursor: pointer;
-}
-
-.osf-form .osf-panel :is(button, a):hover {
-  opacity: 0.85;
-}
-
-.osf-form .osf-line {
-  margin: calc(var(--spacing) * 4) 0 0;
-  text-align: start;
+/* The notice about personal details, and the note shown without JavaScript. */
+:is([data-osf-notice] small, [data-osf-note]) {
+  font-size: var(--text-sm);
+  line-height: var(--text-sm--line-height);
 }
 
 .osf-form .osf-form-error,
@@ -87,17 +39,8 @@
   margin: calc(var(--spacing) * 2) 0 0;
 }
 
-.osf-form .osf-dialog {
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-card);
-}
-
-.osf-form .osf-submitted {
-  background: var(--color-surface);
-}
-
-.osf-form .osf-dialog h2,
-.osf-form .osf-submitted h2 {
+/* The confirmation, in place of the form. */
+.osf-form .osf-sent h2 {
   font-size: var(--text-2xl);
   line-height: var(--text-2xl--line-height);
 }

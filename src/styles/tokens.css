@@ -87,6 +87,8 @@
   --color-surface-feature: #747677;
   --color-surface-translucent: rgb(255 255 255 / 0.76);
   --color-field: rgb(255 255 255 / 0.5);
+  /* The placeholder (D40). Only just 4.5:1 on the field: do not lighten. */
+  --color-placeholder: #6f6f6f;
   --color-header-mobile: #edeeef;
   --color-fg-mobile-nav: #474747;
   --color-footer: #757575;
