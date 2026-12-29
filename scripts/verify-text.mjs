@@ -57,11 +57,13 @@ const EXPECTED = {
   added: [
     // An accessibility affordance, visible only on keyboard focus.
     { text: 'Skip to content', count: 1 },
-    // The contact form's labels and button (D19).
+    // The contact form's labels and button (D19, D40).
     { text: 'Name', count: 1, pages: ['contact'] },
     { text: 'Email Address', count: 1, pages: ['contact'] },
     { text: 'Message', count: 1, pages: ['contact'] },
     { text: 'Submit', count: 1, pages: ['contact'] },
+    // openSendForm's notice about personal details (D39).
+    { text: 'We will use your details to respond to your message. Our form system normally deletes its copy once the message has been delivered.', count: 1, pages: ['contact'] },
     // openSendForm's no-JavaScript line, removed by its starter (D38).
     { text: 'This form needs JavaScript.', count: 1, pages: ['contact'] },
   ],

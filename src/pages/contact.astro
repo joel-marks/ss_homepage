@@ -2,7 +2,7 @@
 /**
  * Contact and fees. "Get in touch" is an <h1> on the live site (CLAUDE.md D18).
  * The form is new: mechanics from docs/form-snippet.html, wording from D19,
- * placement from D25 and D26, key and fields from D32.
+ * placement from D25 and D26, key and fields from D32, labels and placeholder from D40.
  */
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Section from '../components/layout/Section.astro';
@@ -20,7 +20,6 @@ const fields: Field[] = [
     name: 'name',
     id: 'contact-name',
     label: 'Name',
-    placeholder: 'Name',
     required: true,
     autocomplete: 'name',
   },
@@ -29,7 +28,6 @@ const fields: Field[] = [
     name: 'email',
     id: 'contact-email',
     label: 'Email Address',
-    placeholder: 'Email Address',
     required: true,
     autocomplete: 'email',
   },
@@ -38,7 +36,7 @@ const fields: Field[] = [
     name: 'message',
     id: 'contact-message',
     label: 'Message',
-    placeholder: 'Message',
+    placeholder: 'Please use this form to request contact, don’t disclose personal details.',
     required: true,
     wide: true,
   },

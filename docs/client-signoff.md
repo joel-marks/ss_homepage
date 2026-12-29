@@ -12,7 +12,25 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 
 **Why:** The current page has no form, so visitors have to open their own email.
 
-**Worth knowing:** What visitors type is handled by OpenSendForm, Joel's form service, and Cloudflare runs the "are you human?" check. The site has no privacy notice at the moment. One that mentions both would be a good idea.
+**Worth knowing:** What visitors type is handled by OpenSendForm, Joel's form service, and Cloudflare runs the "are you human?" check. The site has no privacy page at the moment, only the short text in item 1a. One that mentions both would be a good idea.
+
+**Approved / Revert:** ______________________
+
+### 1a. Text about personal details under the form (new wording)
+
+**New:** "We will use your details to respond to your message. Our form system normally deletes its copy once the message has been delivered."
+
+**What changed:** This text now stands under the message box. The human check has its own box under it, always in light colours, and starts only when someone uses the form.
+
+**Why:** It comes with the newest version of the form service, and tells visitors what happens to their details.
+
+**Approved / Revert:** ______________________
+
+### 1b. Names above the boxes, and a hint in the message box (new wording)
+
+**What changed:** "Name", "Email Address" and "Message" now stand above the boxes of the form, not inside them. The empty message box shows a hint in grey: "Please use this form to request contact, don’t disclose personal details." It goes away when someone clicks in the box.
+
+**Why:** The names stay visible while someone types, and the hint asks visitors not to send private details.
 
 **Approved / Revert:** ______________________
 
