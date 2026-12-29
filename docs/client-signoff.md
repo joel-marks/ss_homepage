@@ -12,7 +12,7 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 
 **Why:** The current page has no form, so visitors have to open their own email.
 
-**Worth knowing:** What visitors type is handled by OpenSendForm, Joel's form service, and Cloudflare runs the "are you human?" check. The site has no privacy page at the moment, only the short text in item 1a. One that mentions both would be a good idea.
+**Worth knowing:** What visitors type is handled by OpenSendForm, Joel's form service, and Cloudflare runs the "are you human?" check. The new privacy page mentions both: see item 1c.
 
 **Approved / Revert:** ______________________
 
@@ -31,6 +31,18 @@ Please mark each item **Approved** (keep it) or **Revert** (put it back the old 
 **What changed:** "Name", "Email Address" and "Message" now stand above the boxes of the form, not inside them. The empty message box shows a hint in grey: "Please use this form to request contact, don’t disclose personal details." It goes away when someone clicks in the box.
 
 **Why:** The names stay visible while someone types, and the hint asks visitors not to send private details.
+
+**Approved / Revert:** ______________________
+
+### 1c. Privacy page (new wording)
+
+**What changed:** The site has a short privacy page at /privacy/. The line at the bottom of every page now ends "| Privacy", which links to it. The page is not in the menu.
+
+**What it says:** Who owns the site and is responsible for personal details, that the site sets no cookies and does not track visitors, what happens to a message sent with the contact form, and how to ask about personal details or complain.
+
+**Why:** The contact form collects personal details, so visitors should be able to read what happens to them.
+
+**Please check:** The policy is in your name, and you are responsible for it. Please read the whole page.
 
 **Approved / Revert:** ______________________
 

@@ -5,7 +5,8 @@
  * back-to-top button can reach, so below 981px the bottom band reserves the
  * button's height (CLAUDE.md D13).
  *
- * Every list item is a real link (CLAUDE.md D22), as is the credit (D37).
+ * Every list item is a real link (CLAUDE.md D22), as are the credit (D37) and
+ * the privacy page (D41).
  */
 import Container from '../layout/Container.astro';
 import Row from '../layout/Row.astro';
@@ -18,7 +19,7 @@ export interface FooterList {
 interface Props {
   note: string;
   lists: FooterList[];
-  copyright: { lead: string; credit: { text: string; href: string } };
+  copyright: { lead: string; credit: { text: string; href: string }; privacy: { text: string; href: string } };
 }
 
 const { note, lists, copyright } = Astro.props;
@@ -62,7 +63,10 @@ const { note, lists, copyright } = Astro.props;
           target="_blank"
           rel="noopener noreferrer"
           class="text-on-accent no-underline hover:underline focus-visible:outline-on-accent"
-        >{copyright.credit.text}</a>
+        >{copyright.credit.text}</a> | <a
+          href={copyright.privacy.href}
+          class="text-on-accent no-underline hover:underline focus-visible:outline-on-accent"
+        >{copyright.privacy.text}</a>
       </p>
     </Container>
   </div>
