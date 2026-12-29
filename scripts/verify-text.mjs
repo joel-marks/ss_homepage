@@ -90,16 +90,16 @@ const EXPECTED = {
 };
 
 /**
- * The copyright line, each side. They differ in two sanctioned ways: the year
- * (rule 1, D14) and the dropped hosting segment (D15). Matching each side
+ * The copyright line, each side. They differ in three sanctioned ways: the year
+ * (rule 1, D14), the dropped hosting segment (D15) and the privacy link (D41). Matching each side
  * against its own shape keeps the rest pinned character for character.
  */
 const COPYRIGHT_LIVE = /^© \d{4} S\. Stobart \| web services Joel Marks \| carbon neutral hosting$/;
-const COPYRIGHT_BUILT = `© ${new Date().getFullYear()} S. Stobart | web services Joel Marks`;
-/** In the build the name is a link (D37), so the line is two text nodes. */
+const COPYRIGHT_BUILT = `© ${new Date().getFullYear()} S. Stobart | web services Joel Marks | Privacy`;
+/** In the build the name (D37) and "Privacy" (D41) are links, so the line is four text nodes. */
 const CREDIT_NAME = 'Joel Marks';
 const CREDIT_HREF = 'https://www.linkedin.com/in/joelbmarks/';
-const COPYRIGHT_BUILT_NODES = [COPYRIGHT_BUILT.slice(0, -CREDIT_NAME.length).trim(), CREDIT_NAME];
+const COPYRIGHT_BUILT_NODES = [COPYRIGHT_BUILT.split(` ${CREDIT_NAME}`)[0], CREDIT_NAME, '|', 'Privacy'];
 
 function normalise(text) {
   return text.replace(/\u00a0/g, ' ').replace(/[ \t\r\n\f]+/g, ' ').trim();
